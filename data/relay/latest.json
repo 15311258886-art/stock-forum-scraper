@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-26T17:41:04Z",
+ "generated_at": "2026-12-26T21:50:39Z",
  "counts": {
   "yt_cnbc": 15,
   "yt_bloomberg": 15,
   "yt_yahoo": 15,
   "yt_reuters": 15,
   "yt_ft": 15,
-  "bbc_world": 27,
+  "bbc_world": 30,
   "bbc_business": 30,
   "aljazeera": 25,
   "nyt_world": 30,
   "washpost_world": 8,
-  "ft_home": 10,
-  "bloomberg_markets": 8,
+  "ft_home": 9,
+  "bloomberg_markets": 9,
   "economist_finance": 30,
   "gnews_conflict": 25,
   "gnews_disaster": 25,
@@ -202,6 +202,17 @@
    "kind": "influencer"
   },
   {
+   "title": "Christmas Saturday Special",
+   "url": "https://www.youtube.com/watch?v=lSjVBA8tn2U",
+   "summary": "",
+   "publish_time": "2026-12-26 17:52:51",
+   "source_key": "yt_bloomberg",
+   "source_name": "YouTube·Bloomberg TV",
+   "region": "US",
+   "lang": "en",
+   "kind": "influencer"
+  },
+  {
    "title": "MLB Lockout Threatens 2027 Baseball Season",
    "url": "https://www.youtube.com/watch?v=siaje1891dg",
    "summary": "",
@@ -217,17 +228,6 @@
    "url": "https://www.youtube.com/shorts/tLP_CX0-82c",
    "summary": "",
    "publish_time": "2026-12-26 14:00:36",
-   "source_key": "yt_bloomberg",
-   "source_name": "YouTube·Bloomberg TV",
-   "region": "US",
-   "lang": "en",
-   "kind": "influencer"
-  },
-  {
-   "title": "An American Pope, Global Chip Race with China, | Bloomberg This Weekend: Dec 26, 2026",
-   "url": "https://www.youtube.com/watch?v=cJTceLgZSyU",
-   "summary": "",
-   "publish_time": "2026-12-24 16:55:02",
    "source_key": "yt_bloomberg",
    "source_name": "YouTube·Bloomberg TV",
    "region": "US",
@@ -532,6 +532,50 @@
    "kind": "influencer"
   },
   {
+   "title": "Families grieve five children killed in Kinshasa's floods",
+   "url": "https://www.youtube.com/watch?v=ATZLiAGkYrY",
+   "summary": "",
+   "publish_time": "2026-12-26 19:45:45",
+   "source_key": "yt_reuters",
+   "source_name": "YouTube·Reuters",
+   "region": "US",
+   "lang": "en",
+   "kind": "influencer"
+  },
+  {
+   "title": "Ecuador clears mud as El Niño rains leave at least 17 dead",
+   "url": "https://www.youtube.com/watch?v=6vFobno41Yo",
+   "summary": "",
+   "publish_time": "2026-12-26 19:26:20",
+   "source_key": "yt_reuters",
+   "source_name": "YouTube·Reuters",
+   "region": "US",
+   "lang": "en",
+   "kind": "influencer"
+  },
+  {
+   "title": "CCTV footage shows Christmas Day landslide in Indonesia",
+   "url": "https://www.youtube.com/watch?v=Uy2zZ-jYsEA",
+   "summary": "",
+   "publish_time": "2026-12-26 19:04:31",
+   "source_key": "yt_reuters",
+   "source_name": "YouTube·Reuters",
+   "region": "US",
+   "lang": "en",
+   "kind": "influencer"
+  },
+  {
+   "title": "💻 'Artificial' star Andrew Garfield on scrutinizing powerful people",
+   "url": "https://www.youtube.com/shorts/x93OoIJsWqk",
+   "summary": "",
+   "publish_time": "2026-12-26 19:00:16",
+   "source_key": "yt_reuters",
+   "source_name": "YouTube·Reuters",
+   "region": "US",
+   "lang": "en",
+   "kind": "influencer"
+  },
+  {
    "title": "Supporters await Hasina's return to Bangladesh, cars torched",
    "url": "https://www.youtube.com/watch?v=C0VVWhNSxGY",
    "summary": "",
@@ -646,50 +690,6 @@
    "url": "https://www.youtube.com/shorts/oRk_oLqgVv8",
    "summary": "",
    "publish_time": "2026-12-25 23:00:16",
-   "source_key": "yt_reuters",
-   "source_name": "YouTube·Reuters",
-   "region": "US",
-   "lang": "en",
-   "kind": "influencer"
-  },
-  {
-   "title": "'A bit of healing': Lebanon's new politics give blast victims hope",
-   "url": "https://www.youtube.com/watch?v=bQYoN4lqh9U",
-   "summary": "",
-   "publish_time": "2026-12-25 20:34:59",
-   "source_key": "yt_reuters",
-   "source_name": "YouTube·Reuters",
-   "region": "US",
-   "lang": "en",
-   "kind": "influencer"
-  },
-  {
-   "title": "Ukrainians gather at Kyiv Christmas tree during temporary ceasefire",
-   "url": "https://www.youtube.com/shorts/1HqEes3tQo4",
-   "summary": "",
-   "publish_time": "2026-12-25 19:41:44",
-   "source_key": "yt_reuters",
-   "source_name": "YouTube·Reuters",
-   "region": "US",
-   "lang": "en",
-   "kind": "influencer"
-  },
-  {
-   "title": "Ukrainian boy sees first Christmas tree amid holiday ceasefire",
-   "url": "https://www.youtube.com/watch?v=pm3qpjZoLsI",
-   "summary": "",
-   "publish_time": "2026-12-25 18:42:18",
-   "source_key": "yt_reuters",
-   "source_name": "YouTube·Reuters",
-   "region": "US",
-   "lang": "en",
-   "kind": "influencer"
-  },
-  {
-   "title": "Ukrainian boy sees his first Christmas tree during holiday ceasefire",
-   "url": "https://www.youtube.com/shorts/pWmGhM_uUF0",
-   "summary": "",
-   "publish_time": "2026-12-25 18:30:20",
    "source_key": "yt_reuters",
    "source_name": "YouTube·Reuters",
    "region": "US",
@@ -862,9 +862,9 @@
    "kind": "influencer"
   },
   {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "publish_time": "2026-12-26 13:05:14",
    "source_key": "bbc_world",
    "source_name": "BBC World",
@@ -884,10 +884,43 @@
    "kind": "media"
   },
   {
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "publish_time": "2026-12-26 15:19:58",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "publish_time": "2026-12-26 21:38:10",
+   "source_key": "bbc_world",
+   "source_name": "BBC World",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "publish_time": "2026-12-26 19:03:59",
+   "source_key": "bbc_world",
+   "source_name": "BBC World",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+   "publish_time": "2026-12-26 18:27:47",
+   "source_key": "bbc_world",
+   "source_name": "BBC World",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "publish_time": "2026-12-26 20:45:16",
    "source_key": "bbc_world",
    "source_name": "BBC World",
    "region": "GLOBAL",
@@ -899,6 +932,17 @@
    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
    "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
    "publish_time": "2026-12-26 16:14:23",
+   "source_key": "bbc_world",
+   "source_name": "BBC World",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "publish_time": "2026-12-26 15:19:58",
    "source_key": "bbc_world",
    "source_name": "BBC World",
    "region": "GLOBAL",
@@ -1049,10 +1093,10 @@
    "kind": "media"
   },
   {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "publish_time": "2026-12-24 16:40:54",
+   "title": "Watch: Landslide captured on CCTV in Indonesia",
+   "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+   "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+   "publish_time": "2026-12-26 20:33:37",
    "source_key": "bbc_world",
    "source_name": "BBC World",
    "region": "GLOBAL",
@@ -1086,17 +1130,6 @@
    "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
    "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
    "publish_time": "2026-12-24 22:55:49",
-   "source_key": "bbc_world",
-   "source_name": "BBC World",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
-   "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-   "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-   "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-   "publish_time": "2026-12-24 17:33:06",
    "source_key": "bbc_world",
    "source_name": "BBC World",
    "region": "GLOBAL",
@@ -1159,10 +1192,10 @@
    "kind": "media"
   },
   {
-   "title": "Boxing Day sales off to steady start, early data suggests",
+   "title": "Boxing Day sales footfall down 11% year on year",
    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-   "publish_time": "2026-12-26 16:51:44",
+   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "publish_time": "2026-12-26 18:08:04",
    "source_key": "bbc_business",
    "source_name": "BBC Business",
    "region": "GLOBAL",
@@ -1489,6 +1522,94 @@
    "kind": "media"
   },
   {
+   "title": "Poland and Finland report new Russian military airspace violations",
+   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+   "publish_time": "2026-12-26 21:25:48",
+   "source_key": "aljazeera",
+   "source_name": "Al Jazeera",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+   "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+   "publish_time": "2026-12-26 21:21:51",
+   "source_key": "aljazeera",
+   "source_name": "Al Jazeera",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+   "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+   "publish_time": "2026-12-26 20:47:28",
+   "source_key": "aljazeera",
+   "source_name": "Al Jazeera",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "publish_time": "2026-12-26 20:22:46",
+   "source_key": "aljazeera",
+   "source_name": "Al Jazeera",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+   "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+   "publish_time": "2026-12-26 19:31:34",
+   "source_key": "aljazeera",
+   "source_name": "Al Jazeera",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Can the US block China’s access to AI chips?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "summary": "Trump says he will sign a bill tightening export controls.",
+   "publish_time": "2026-12-26 19:04:00",
+   "source_key": "aljazeera",
+   "source_name": "Al Jazeera",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
+   "publish_time": "2026-12-26 18:44:12",
+   "source_key": "aljazeera",
+   "source_name": "Al Jazeera",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+   "publish_time": "2026-12-26 17:54:47",
+   "source_key": "aljazeera",
+   "source_name": "Al Jazeera",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
    "title": "Peruvians fight on Christmas Day to settle disputes",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
    "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
@@ -1632,7 +1753,7 @@
    "kind": "media"
   },
   {
-   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
    "summary": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
    "publish_time": "2026-12-26 13:13:59",
@@ -1676,98 +1797,10 @@
    "kind": "media"
   },
   {
-   "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-   "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-   "publish_time": "2026-12-26 11:50:13",
-   "source_key": "aljazeera",
-   "source_name": "Al Jazeera",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
-   "title": "Ebola death toll surpasses 7,000 in DR Congo",
-   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-   "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
-   "publish_time": "2026-12-26 11:35:49",
-   "source_key": "aljazeera",
-   "source_name": "Al Jazeera",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
-   "title": "India’s women Gen Z protesters fighting for change",
-   "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-   "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
-   "publish_time": "2026-12-26 11:30:00",
-   "source_key": "aljazeera",
-   "source_name": "Al Jazeera",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
-   "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-   "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-   "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
-   "publish_time": "2026-12-26 10:31:39",
-   "source_key": "aljazeera",
-   "source_name": "Al Jazeera",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
-   "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-   "summary": "Police say 15,000 of Hasina&#039;s supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-   "publish_time": "2026-12-26 10:25:09",
-   "source_key": "aljazeera",
-   "source_name": "Al Jazeera",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
-   "title": "China says US must ‘stop threatening Cuba’",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-   "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-   "publish_time": "2026-12-26 10:24:52",
-   "source_key": "aljazeera",
-   "source_name": "Al Jazeera",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
-   "title": "What’s happening along the Sudan-Ethiopia border?",
-   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-   "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-   "publish_time": "2026-12-26 09:48:32",
-   "source_key": "aljazeera",
-   "source_name": "Al Jazeera",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
-   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-   "summary": "USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-   "publish_time": "2026-12-26 09:35:41",
-   "source_key": "aljazeera",
-   "source_name": "Al Jazeera",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
    "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
    "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-   "publish_time": "2026-12-26 13:11:02",
+   "publish_time": "2026-12-26 17:51:00",
    "source_key": "nyt_world",
    "source_name": "NYT World",
    "region": "US",
@@ -1775,10 +1808,10 @@
    "kind": "media"
   },
   {
-   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-   "publish_time": "2026-12-26 15:37:45",
+   "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+   "publish_time": "2026-12-26 20:26:42",
    "source_key": "nyt_world",
    "source_name": "NYT World",
    "region": "US",
@@ -1789,7 +1822,7 @@
    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
    "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-   "publish_time": "2026-12-26 16:53:01",
+   "publish_time": "2026-12-26 18:51:15",
    "source_key": "nyt_world",
    "source_name": "NYT World",
    "region": "US",
@@ -1918,6 +1951,17 @@
    "kind": "media"
   },
   {
+   "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+   "publish_time": "2026-12-26 20:45:09",
+   "source_key": "nyt_world",
+   "source_name": "NYT World",
+   "region": "US",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
    "title": "Good Advice",
    "url": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
    "summary": "Today, we close out the year with words of wisdom from Morning readers.",
@@ -1940,10 +1984,10 @@
    "kind": "media"
   },
   {
-   "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+   "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
    "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
    "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
-   "publish_time": "2026-12-26 10:00:29",
+   "publish_time": "2026-12-26 20:18:06",
    "source_key": "nyt_world",
    "source_name": "NYT World",
    "region": "US",
@@ -2083,12 +2127,12 @@
    "kind": "media"
   },
   {
-   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-   "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-   "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
-   "publish_time": "2026-12-24 17:44:40",
-   "source_key": "nyt_world",
-   "source_name": "NYT World",
+   "title": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+   "url": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
+   "summary": "The commander of the Finnish Air Force said F/A-18 Hornet fighter jets were scrambled to shoot down a missile as it approached a weapons depot.",
+   "publish_time": "2026-12-26 17:54:02",
+   "source_key": "washpost_world",
+   "source_name": "Washington Post World",
    "region": "US",
    "lang": "en",
    "kind": "media"
@@ -2107,7 +2151,7 @@
   {
    "title": "A hobbyist says he has unlocked the mysteries of Russia’s ‘Doomsday Radio’",
    "url": "https://www.washingtonpost.com/world/2026/12/26/hobbyist-says-he-has-unlocked-mysteries-russias-doomsday-radio/",
-   "summary": "For nearly 50 years, transmissions from frequency UVB-76 have fascinated radio enthusiasts. Now one hobbyist believes he has figured its purpose with the help of AI.",
+   "summary": "For nearly 50 years, transmissions from frequency UVB-76 have fascinated radio enthusiasts. Now one hobbyist believes he has figured out its purpose with the help of AI.",
    "publish_time": "2026-12-26 10:00:00",
    "source_key": "washpost_world",
    "source_name": "Washington Post World",
@@ -2171,17 +2215,6 @@
    "kind": "media"
   },
   {
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "summary": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk started work Thursday morning to remove a pump module that helps keep the ISS from overheating.",
-   "publish_time": "2026-12-24 19:00:00",
-   "source_key": "washpost_world",
-   "source_name": "Washington Post World",
-   "region": "US",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
    "title": "Global real house prices suffer longest losing streak since 2008",
    "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
    "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
@@ -2237,17 +2270,6 @@
    "kind": "media"
   },
   {
-   "title": "Finland says downed object was probably a Russian cruise missile",
-   "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-   "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-   "publish_time": "2026-12-25 23:29:11",
-   "source_key": "ft_home",
-   "source_name": "Financial Times",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "media"
-  },
-  {
    "title": "Amazon falls further behind Starlink in satellite internet race",
    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
    "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
@@ -2288,6 +2310,17 @@
    "source_key": "ft_home",
    "source_name": "Financial Times",
    "region": "GLOBAL",
+   "lang": "en",
+   "kind": "media"
+  },
+  {
+   "title": "Christmas Saturday Special",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+   "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist Paul Krugman, Swarovski CEO Alexis Nasard, People Inc. Chief Business Editor and Investopedia Editor-in-Chief Caleb Silve",
+   "publish_time": "2026-12-26 17:51:31",
+   "source_key": "bloomberg_markets",
+   "source_name": "Bloomberg Markets",
+   "region": "US",
    "lang": "en",
    "kind": "media"
   },
@@ -2743,6 +2776,17 @@
    "kind": "aggregator"
   },
   {
+   "title": "Five major geopolitical events to watch next week - Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VR0VNYXlMcllVREdOUy1VS0Y3dFNUZzNtaTFCcTFuQV81MUdoeDZ4WUFKdno2cGVST3NjQl96MnRwRGJjZjRaZ3N1QlNKZF8tekdfNDFJQlpQME5KbFVfdXlOSVpLcGNMdUhLdS00UmlsN0s4NjBORGl3?oc=5",
+   "summary": "Five major geopolitical events to watch next week Latest news from Azerbaijan",
+   "publish_time": "2026-12-26 20:19:51",
+   "source_key": "gnews_conflict",
+   "source_name": "GoogleNews·地缘冲突",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
    "title": "The End of Postwar Japan - Geopolitical Futures",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEaGs0UVR2dmxQQ3VWM3E4VDhsQTlnVU5vdHp1dFRoNEFvdDkxa2ZiSW5RX08xVzVtVUdzdGkteEpBQzhfNjg1VDk2WmJFM1RwbGZBalJTeVdkd29lQUZNRzNiOHBKdkFm?oc=5",
    "summary": "The End of Postwar Japan Geopolitical Futures",
@@ -2758,17 +2802,6 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRlEzTVFISm5CWnZWREp0VUtheGNYZWNKUGdQSGVRMjFLYzlRd3VuYUNjckdzek53cW5TQ1AySTN2TnNxYWh0WkZFWFp1THNuZXRPYjVBMW5YQU9LLUQxUjA4MEJoM0RnN1E3Xy01VXRGS0RuWkZCc3FDWjZha0VzQk96ZHVFSWpyX2x1N1lISmY?oc=5",
    "summary": "Geopolitical conflict tops shipping’s list of risks for 2027 Kuehne+Nagel",
    "publish_time": "2026-12-18 09:00:00",
-   "source_key": "gnews_conflict",
-   "source_name": "GoogleNews·地缘冲突",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "APAC CFOs: Geopolitical conflict as the greatest business risk in 2027 - FutureCFO",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVZ4ckxpdkNSTFZkRzBsWTFNVko1MTV2cVlDLTJlWkViT1Vycm9KTjk5czNQT1k3YkROUndmZjdDaER0QlZjR2p2R3JyOWpmTnFsd1NkTkhlYmcyRjV5TFBVV1R0cTN1djdGWU82QTJVdFJaUmRqRDM0N29XQ1ZudGFNQnR0UG5rTHV2UGNlcDdtQ2xjc2hZ?oc=5",
-   "summary": "APAC CFOs: Geopolitical conflict as the greatest business risk in 2027 FutureCFO",
-   "publish_time": "2026-12-15 16:17:16",
    "source_key": "gnews_conflict",
    "source_name": "GoogleNews·地缘冲突",
    "region": "GLOBAL",
@@ -2985,186 +3018,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Magnitude 3.7 earthquake rattles Northwestern Tennessee with shaking reported in neighboring states - FOX Weather",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNl9iLTlFTF82ZHVOLXp1Sm10djVkZGRHQnVlZDdYUVFLLV8wTVltNkxWT0daMG5iN1QxRy01a0pQOFRDQ1lSamVzQ2lZYzdYb1djZDJmaTF6bnZua0RPRzFhUnBPRmQ2bGl3cm12WTY5YVpnek54VXZZZm13V3liZnhWWlBZZUNqRlBGWjhWRjNsMnNlblU2YUlZUms2WjlCcWZQRjJaakdiMWFSZGNQRXJjMy1FQjlaREkwTEF0ZE8yeEhudU1HTnpod9IB0AFBVV95cUxNUjhRVTV3SVR2UU5ieXJrOXRpWHNRWmtuQWVrZHNFUUwzMFV3NndrdFJ4RG9YbVlVbHQyaU9lV2pqY293SmNobHE2bzlNRU8xSkg3anc4WEdWdHNHSzNtbG41aXlxRkJmWGVOVXVkTC05SkFwZ0Q5VFE3ZzNZUkE1N1YwSlZlS29GRGhBcE9VWHZMWV9aeXVxYWpPSXhaLV9FV0dyX3MweDByMXotVWRJNjU1N0ZSVEUtS2txVlVQbDVfRzBOUDhoN1lQWS1NeHNu?oc=5",
-   "summary": "Magnitude 3.7 earthquake rattles Northwestern Tennessee with shaking reported in neighboring states FOX Weather",
-   "publish_time": "2026-12-26 11:32:00",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQnNEa3g4T2NSenVBbmNoQXFqdnEzbUE2OGhpM0dsM2VmOGhQV3RjTXBDZjlqTWNNaG5DdXI0RzRfdkpEZEtYREt0cEotWTVHaWRhekNueE05OHp4S25tTTE4b3V4bXh6V1BVZEplbkN1M3FHc3hSc3B2NTNycmRONVliek1vN0lqTVpKbXhUOVBQMHVhSThNMzcwQzRpaGwtcG5IemVJUkdhTlZxOHExQzNfbkE1d0k?oc=5",
-   "summary": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia Reuters",
-   "publish_time": "2026-12-25 22:15:55",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "UPDATE: Flood advisory issued for North Bay until Saturday midday due to prolonged rainfall - Sacramento Bee",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KSGs2UXdYTjNDTEx4TGt5RE5oWkk5SE5GQ1NkdG5adk5Da1NaS1ZadUJmeVRfbVZpSnBWX3JwZWpFOEZzbzRCZkxXVjlqbEdxWGstM2tORkJNaVM2WjZQSG1IeFVEYVExcmU3YjRSYw?oc=5",
-   "summary": "UPDATE: Flood advisory issued for North Bay until Saturday midday due to prolonged rainfall Sacramento Bee",
-   "publish_time": "2026-12-26 16:54:07",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "NRT Global Flood Products - NASA Earthdata (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlM4aGtsUXJCX3hBTkpPeTVKUEJfaHpkdC1STU9LQlpNQXoxb2podWxEN2MwMnhnN2ZRM1ZCUkhoSHBUcjdObFlEX2hOWEduZlMzc1B5U1dyQWExSk1pNWtobjM0c3J3azA0M1duVkZ6Vm00aUk4U2luYlI1djYxMEJIaGNfTnotWEllNF9LSWxtREcxX2FGVFdmX0E0WGpE?oc=5",
-   "summary": "NRT Global Flood Products NASA Earthdata (.gov)",
-   "publish_time": "2026-12-23 08:00:00",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Bay Area earthquakes: East Bay quake swarm continues after 3.5-magnitude quake strikes near Alamo - ABC7 Bay Area",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDNDODRLSEctcUpGU1d3Mld1bHpiNDdrYnJsN2g2TWdGY3Ntc1c1Nm9lRXJNR3dWcm5EbjRRUzBlU0dkQU0wbEd5QmVjTE0yS1NCV3g5ZFNhZGt6LUYxX2lHZEZ2akNSTWJCenB3MWdOd2FrNVJtX1hWbXcxN29fcmFWNDVwNjFwMWJmR3U4YV9nZUZyV2VMNDZwaHpXaHpoeUdCYWJZYTNkS05yRVhz0gG0AUFVX3lxTFB2eXd3eGJ4SVFDUWg5azN0NkhtVXZ4VlZPVkdSamFOYmhhUmdwMzR1ZEwzRWVVQ3B6TG1fenZhUjRTVC1rbGQwaXVHemVuQ1Z4SFJGWDd4anAwZjVxeGpVRnE2SDdud3ZLRFlGNTZPczFDSGJ2dmY3VDYtTmhLazBsaDhQd1N1dXR3c2lfQ2tGMWltMWsweGRSX3dpWUhLTVdyRTktcUU5ZHY5WUhNck5CQU9nRg?oc=5",
-   "summary": "Bay Area earthquakes: East Bay quake swarm continues after 3.5-magnitude quake strikes near Alamo ABC7 Bay Area",
-   "publish_time": "2026-12-25 17:50:43",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak00QVZsOEtIS24ySTBVSFB3WHE5R0xfNExWOERDVnBUTkFxRFFXZERndzdPUWg2dzllRm9leEtqRDd6WGlEY29ESTA3TXZ5Y2pXWG9qTlpqWDl3d1oyY21zMFRkWWI5RWFuSW1sVFM3UDFoeXdacUNkZTB0YjhKUTBUN3JhaWdIT1h4WFlVMVZqQQ?oc=5",
-   "summary": "No money, no homes, no hope: Nepal flood survivors despair at slow progress The Guardian",
-   "publish_time": "2026-12-26 02:30:00",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "GUEST COLUMN: We must manage the costs and risks of wildfire - Rogue Valley Times",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GV2x1Njh3ZU9qYnpUaU1lWDF5Zjc3dFQ4LVJWYm5yMlhTMVkyVEJWWncwaFBSOU1Wc0dtVmtwMGt5ZlJ6LWxtdjVSTkNuREZSblpmcXZQRkFyNWYzOFJiNHczdm1Cb1hnNkF5bDVsb1FGTHVpQ3FoaW5xSjh6QQ?oc=5",
-   "summary": "GUEST COLUMN: We must manage the costs and risks of wildfire Rogue Valley Times",
-   "publish_time": "2026-12-26 15:01:24",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Magnitude 3.6 earthquake strikes California's central coast, USGS says - ABC30 Fresno",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUgwNUZQQVJ4MHNoVGNXV1E3cnZGZHFyYkx1ckpqMTBHRnZEb1dvS2daQXhFbWRIWnVmSzFCeklqTUtzQnIzM2d6NE9Ja0d6Q0NOSzV0UnhZNEdCdjIwRzB4eUc3WkVjenZSSTc1NHhnV0M2U3ZtaUhrd1ZidmVfV0lDb21oQ29Id200ZkpIcHV0N2VYZEg1WWR3WnVQVEdSbGNz?oc=5",
-   "summary": "Magnitude 3.6 earthquake strikes California's central coast, USGS says ABC30 Fresno",
-   "publish_time": "2026-12-25 04:59:26",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "More storms threaten post-Christmas travel, with 50 million under flood alerts in the East - NBC News",
+   "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts - NBC News",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpUM3VVSzBDaG43eWl4NkRmemJNWnlYYTMxOFpmUlkteVNLZ2NTZEhsZ3NkN0QtX0Q3MHhLM1NKWno5cEJCbXh6MlB6ZTdTWm1BeVhEcnMxTjBiYmQ0SnJ2aXZsS0VhRFFtcXMxeFFCMmdUUHBZRU5fSVJwckVQTjFCMWduMUJJOHBJ?oc=5",
-   "summary": "More storms threaten post-Christmas travel, with 50 million under flood alerts in the East NBC News",
-   "publish_time": "2026-12-26 16:53:08",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "3.7 magnitude earthquake hits Lake County, Tenn. - localmemphis.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWhEd19VLTVTbUxKZENuR1lIZTAycXlheS03UUtGNXpjRFZXRlp6aUlQMDRtQnBrZ2NlRVJqNUpvTFl3ODJtZm4tRXBtTndoZmR5cV91OWtqYmNjSXpsNE42MlVxanAzWUl3Z3VwM0MweEdqbzRGLVlYUmhlZzRrMXBBZXNYMHlBYUhsYjJ0N0hDRVJsblZQMFVpdnpOZ2RhcHU2dGlpNGFPcEk3TC1yMw?oc=5",
-   "summary": "3.7 magnitude earthquake hits Lake County, Tenn. localmemphis.com",
-   "publish_time": "2026-12-26 17:31:00",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Flood watch issued for Lehigh Valley as next coastal storm moves in; snow possible in Poconos - The Morning Call",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWkt0V2tGTjdNY1hDaTBPTVNVbnhORWpQWUxzWG5TQUdyTTZ6NXJxMjg1QVMxbmZNdU14R3d5Uk1pQ1c1YnpPOGZQTmFfR2xHOFZZQzRIRmhzVFdRMFVzbTE5cTdLOTdjSlNydHRzcnE4SHBOdGdKVVdVR3J3NnV0RTBhbmZqMENCQWxoUmhXNGhmWVhELVpvbjJ4QmlxZlZscGU4Zk5Tb3RjM2ItRHY1N283WFc1eXNjajF0TjF2ZDEzbEVI?oc=5",
-   "summary": "Flood watch issued for Lehigh Valley as next coastal storm moves in; snow possible in Poconos The Morning Call",
-   "publish_time": "2026-12-26 15:20:05",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Direct Relief Surpasses $6 Million in Aid to Nepal After Devastating Floods - Direct Relief",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb2pTMmg3QUdJek14cXNCbzdQNDd2cW9tb2NQWFRYODRqQ2Y4ZTc0aWRQcmpFeTJZSmRoV3NYWmVGcW5vcTAzQnN3SUtKUGxxaFA1dmlmd3RIeWsyb216X1ViNlFSalhXTnVZMTN5RW0xZlUwaVhsQ2M5U3M5VFF4aVpQNjJNdw?oc=5",
-   "summary": "Direct Relief Surpasses $6 Million in Aid to Nepal After Devastating Floods Direct Relief",
-   "publish_time": "2026-12-26 10:59:00",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Seismic activity on Dec. 26: Earthquake near Pinnacles, CA reported - magnitude 2.8 - Sacramento Bee",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HWmlPNXFWVlBNRk1wbDJrbmdhSE9pZmdRdE5BVUFSajBqaC16eDExVXhXMkI1dnloeUdqT2FwMjFPbGF6ejZna19hX0FIMXhOclVDQWw4Skg0T0w0bkJwMTlveHJlZXdkUExPSEt3NG41Q1ljYWlYcVFaS3E?oc=5",
-   "summary": "Seismic activity on Dec. 26: Earthquake near Pinnacles, CA reported - magnitude 2.8 Sacramento Bee",
-   "publish_time": "2026-12-26 15:08:06",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Update: 2.8 magnitude earthquake shakes near Alberto Oviedo Mota, B.C., MX on Dec. 26 - Sacramento Bee",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53OGRTc2ZHbnVRSG1tZE5UVEZKWjhSZnVkaDVKcGNjWDhmekRmSXZpLWo4dHQzVkJkQlhRaVhDUFZBeTNaUUN2cV9EMk02M3o1UHFUd1ZrOG1TTjFqQU5GS0drWmRKV0NBV2VvTWhHM1R2NTVMUlhRc0p6TWI?oc=5",
-   "summary": "Update: 2.8 magnitude earthquake shakes near Alberto Oviedo Mota, B.C., MX on Dec. 26 Sacramento Bee",
-   "publish_time": "2026-12-26 16:38:06",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Breaking: New wildfire reported in Los Angeles County on Dec. 25 - Sacramento Bee",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PSlhGaS0wcFIyLUNUMTFYVGRYc01vMDAwT0JiVGZwUGFmUWNvQUxjSk9FNDA2VVhscUZiTGhLM09GR0hFdGRyQ0x2SmJfa2ZUQ0dlVHZYaHpBc0ZTc1VuNnBJWEdidGhQRGdEM0lrNjJ3enVq?oc=5",
-   "summary": "Breaking: New wildfire reported in Los Angeles County on Dec. 25 Sacramento Bee",
-   "publish_time": "2026-12-26 06:56:06",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "3.7 magnitude earthquake recorded near Caruthersville - K8 News | Jonesboro, Arkansas",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkJiU2FBR0FpWHoxODQ2ZkhDSmFSQ1plcHl0aHV1TnpVQkVPQk0tMXZhenVQVlVIaHN0T2tXaEtRdDRGSXlmMWVGaUVvM2JMQmNaRjBiRHZELXdfMDQxWmpIU3lqUTItYnRqOVlnVFNGR2FwQUtTM0F3aWZWSGhqSjFNX1I1V0JGdktVbGcyQQ?oc=5",
-   "summary": "3.7 magnitude earthquake recorded near Caruthersville K8 News | Jonesboro, Arkansas",
-   "publish_time": "2026-12-26 14:02:00",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Flood advisory issued for San Francisco and San Mateo counties until Saturday midday - Sacramento Bee",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEOWpOa0NVcDlwaE5Fb3hJT0llT1dwa2VEOUdCYU1iR1dSdlFPamVZaW5mWi1TNVdIZ2hPbmI4TkRzQXFZZGlFZjFKYU9waVI0bDlyZlI3MWZJRGpuRHJCVTljVVBsem4xQmRoLWdEbw?oc=5",
-   "summary": "Flood advisory issued for San Francisco and San Mateo counties until Saturday midday Sacramento Bee",
-   "publish_time": "2026-12-26 16:54:06",
+   "summary": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts NBC News",
+   "publish_time": "2026-12-26 19:41:51",
    "source_key": "gnews_disaster",
    "source_name": "GoogleNews·洪涝灾害",
    "region": "GLOBAL",
@@ -3183,28 +3040,6 @@
    "kind": "aggregator"
   },
   {
-   "title": "Man kayaks in his basement after storms flood homes - NBC News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEZxV1Q1Ry1JSG5ORU9FOW5hYmNXUENadlhITXVQMFYtYjItdzdHMEZlLTNZRm5MVUZiMGw3YUlsYU03TERnVTF5eDNuN2x3cDlpQlhaNUdfNzY2ZEZna240R0hTZ25NcnNqcno4M2xFMFMzMHViNjF1ZEM5TkZaX2lfQll0ckJpZDZTaDdrM2g4UmJfOVdaSWdFQzRzMWJVQXNv?oc=5",
-   "summary": "Man kayaks in his basement after storms flood homes NBC News",
-   "publish_time": "2026-12-26 16:31:25",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Storms to soak Mendocino County through New Year’s Day, raising flood risk - The Mendocino Voice",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnVwYTFMQTFPbHMwZ080Q3JvWlVLeXRMV1lEa05ycVNfMllfeGdNYmVrUEtESlY1d0d5dnUyZ2VtVmw4LWxZVGtMOS1hV1daTFN4T3pHOWt4WmstZThkUDF5aTdHTWY4U1hCUnVYX1pmSEVtMjdnUFU4WUNuSnZyN3BldjJ3d2xJTVdleWw1ZzV5THJpNUxYbGFwaGdoanZNQ1B3bFVBQQ?oc=5",
-   "summary": "Storms to soak Mendocino County through New Year’s Day, raising flood risk The Mendocino Voice",
-   "publish_time": "2026-12-26 16:40:16",
-   "source_key": "gnews_disaster",
-   "source_name": "GoogleNews·洪涝灾害",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
    "title": "Magnitude 3.7 earthquake shakes West Tennessee, felt in neighboring states - WZTV",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenZBOFVIQ2E4N2ZLTVNSZWR3cHRuU2J2S3pWMk5Jalp2bmtabERKTmhNTTJDM3NvM0dFX2VZODdiQlNJeUs1QzhnT0xrOUJPS3pQZ2tGSmllODdEOWw4ZkpsZGNFOUNzSFl1UUxOLTBDaVpiRjBJMGFXa05iMTZra2VURmVudURUQWZUQmZlMDVqWjNvcEwzTElGb3hlTktNcFh3?oc=5",
    "summary": "Magnitude 3.7 earthquake shakes West Tennessee, felt in neighboring states WZTV",
@@ -3216,10 +3051,32 @@
    "kind": "aggregator"
   },
   {
+   "title": "Magnitude 3.7 earthquake rattles Northwestern Tennessee with shaking reported in neighboring states - FOX Weather",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNl9iLTlFTF82ZHVOLXp1Sm10djVkZGRHQnVlZDdYUVFLLV8wTVltNkxWT0daMG5iN1QxRy01a0pQOFRDQ1lSamVzQ2lZYzdYb1djZDJmaTF6bnZua0RPRzFhUnBPRmQ2bGl3cm12WTY5YVpnek54VXZZZm13V3liZnhWWlBZZUNqRlBGWjhWRjNsMnNlblU2YUlZUms2WjlCcWZQRjJaakdiMWFSZGNQRXJjMy1FQjlaREkwTEF0ZE8yeEhudU1HTnpod9IB0AFBVV95cUxNUjhRVTV3SVR2UU5ieXJrOXRpWHNRWmtuQWVrZHNFUUwzMFV3NndrdFJ4RG9YbVlVbHQyaU9lV2pqY293SmNobHE2bzlNRU8xSkg3anc4WEdWdHNHSzNtbG41aXlxRkJmWGVOVXVkTC05SkFwZ0Q5VFE3ZzNZUkE1N1YwSlZlS29GRGhBcE9VWHZMWV9aeXVxYWpPSXhaLV9FV0dyX3MweDByMXotVWRJNjU1N0ZSVEUtS2txVlVQbDVfRzBOUDhoN1lQWS1NeHNu?oc=5",
+   "summary": "Magnitude 3.7 earthquake rattles Northwestern Tennessee with shaking reported in neighboring states FOX Weather",
+   "publish_time": "2026-12-26 11:32:00",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Huge waves, heavy rain flood Bay Area roads as king tides peak - San Francisco Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVXA5VDROUVI3N2FDWDJ6VjhVQXUwLWM0Uk1wNkk5cXBMR2w1Q2ZncF9zMHNLMlNDdmQ4akhSNG1GVEJicGQzb3ZhSlRYcTVUWWh3OE1pbzUwRG1nS2dUYlozYzZiMGdpbmN0eTg3ODgzOWZXTXNycDdfb096Y2U3NXg0ZXRVZ2VBQnc?oc=5",
+   "summary": "Huge waves, heavy rain flood Bay Area roads as king tides peak San Francisco Chronicle",
+   "publish_time": "2026-12-26 21:11:15",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
    "title": "Gov. Ayotte visits flood-hit northern NH, thanks first responders - WMUR",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTTmg1UXVUNm16Ym5RT18wUWRJNTRYUFdUS2M3NVByRlBEam1UVy1LTGtTNTJCTllyX3lLS1g5RE5IMXpCQXoyTWYwWDIwbEEtSU04TG1WdE1wcElkVWNtVC1zSTVHbUVBYWw5QU5tSVJneENMM0ttcw?oc=5",
    "summary": "Gov. Ayotte visits flood-hit northern NH, thanks first responders WMUR",
-   "publish_time": "2026-12-26 03:17:00",
+   "publish_time": "2026-12-26 19:17:00",
    "source_key": "gnews_disaster",
    "source_name": "GoogleNews·洪涝灾害",
    "region": "GLOBAL",
@@ -3227,10 +3084,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Flood Watch issued ahead of another nor'easter storm set to impact the Philadelphia region - CBS News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVEpQbzhtNmdmRVBoaDNidHRqYjFBM3czckdUQzdIQnc0NnNMY2ZRTWJYeDRMQU1OUW5odzhYRXdiMnhiVDRBRHlkQWVyZ0lDUVhKb2U1NnNRZk1NMGd1eUI0LXJ1aDZJRVhCOVBJOVk2UE8wWktXcUhMeE9feHFtLW1wbG9scmF2RVZzaXhiQ09nV1UyNk5TWEd2dm5Edw?oc=5",
-   "summary": "Flood Watch issued ahead of another nor'easter storm set to impact the Philadelphia region CBS News",
-   "publish_time": "2026-12-26 12:27:00",
+   "title": "NYC, North Jersey and Connecticut under Flood Watches as nor'easter threatens more rain - FOX 5 New York",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdXNOdU5XNHBEal80ellnekhhMTg4azM3c295OUNBclgzREFHeElNaTRjeTg4a3JiNW9xbkVmbjVQYk1UQU5ILTJDNWZVY1RpU3JqYzltMUFVeVhBN0EzU1g5UEtYNlJ3NEZEOWRhV0VsRmkyQk91b2gxTjJKb0M5TTVjWG4weDJRdGxGMlBNZ29qWW1CMXFYTlI5SlRjczdDSnVDUjh4NVQ3WnplRjB3YU1EOS1tYWdrRzJr0gHAAUFVX3lxTE1Za2RJUDVYZDY0OWU3Y2pzYkoyeFI1cWhtWFhWZFF1bUlMTEFBRllhUFRucGl5dFBOTDl2SEZoZ2FYaXVreVJZaS1yYnhFM0t6LUYtaXRqQXRuWDg1VnJLM3Z3REFPaUdiNks2TUlJcnFJNS0wY3QtLW1vanBFZDc0cE9kM3VyQVAxdlBfbG9JZllNVTBpdGhtOFNkQWNTUk9DYktqdVROWGRJWUZVN3EyR3lPUWRkSFd2VTlKVlBmdg?oc=5",
+   "summary": "NYC, North Jersey and Connecticut under Flood Watches as nor'easter threatens more rain FOX 5 New York",
+   "publish_time": "2026-12-26 18:55:59",
    "source_key": "gnews_disaster",
    "source_name": "GoogleNews·洪涝灾害",
    "region": "GLOBAL",
@@ -3238,10 +3095,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6UjNoN1hweXQxaEV5VmpwakY1MVZUNXREUFN2MHBBU2xyd3pUNTQ1Sk9ESlI0UE9Yd2h0MVJIMHpGN2tjSnljZzZBVXo0QVY1MzBTSHBaejl2dDRPLUJpR3hzNmthZ2kwamhrVTFrQjF0M0p6NEk1RTNoZHRYSW8?oc=5",
-   "summary": "One day in burning Britain: inside the wildfire crisis that took hold this summer The Guardian",
-   "publish_time": "2026-12-26 06:00:00",
+   "title": "UPDATE: Flood advisory issued for Napa County Saturday afternoon due to prolonged rainfall - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KSGs2UXdYTjNDTEx4TGt5RE5oWkk5SE5GQ1NkdG5adk5Da1NaS1ZadUJmeVRfbVZpSnBWX3JwZWpFOEZzbzRCZkxXVjlqbEdxWGstM2tORkJNaVM2WjZQSG1IeFVEYVExcmU3YjRSYw?oc=5",
+   "summary": "UPDATE: Flood advisory issued for Napa County Saturday afternoon due to prolonged rainfall Sacramento Bee",
+   "publish_time": "2026-12-26 20:16:08",
    "source_key": "gnews_disaster",
    "source_name": "GoogleNews·洪涝灾害",
    "region": "GLOBAL",
@@ -3249,10 +3106,186 @@
    "kind": "aggregator"
   },
   {
-   "title": "Flood warnings continue, rain returns tomorrow for Tallahassee, the Big Bend and South Georgia - WCTV",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamE1SlBpZmMzbTZVXzdUN1pfWFlkQUFsalc5ZkZGMlpFZFl2ZUFUdFBNSWdlMzBrenVPN3UxaGZ4NDJEdTNYdVRKZm9vamhUamhQcURDcFUxUWx1MzBXYjdPTDhRMW80Z0xHUS1POHhVV05JdVpnbkpDTUd0YjJjX3Q5SQ?oc=5",
-   "summary": "Flood warnings continue, rain returns tomorrow for Tallahassee, the Big Bend and South Georgia WCTV",
-   "publish_time": "2026-12-26 12:51:00",
+   "title": "3.7 magnitude earthquake hits Lake County, Tenn. - localmemphis.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWhEd19VLTVTbUxKZENuR1lIZTAycXlheS03UUtGNXpjRFZXRlp6aUlQMDRtQnBrZ2NlRVJqNUpvTFl3ODJtZm4tRXBtTndoZmR5cV91OWtqYmNjSXpsNE42MlVxanAzWUl3Z3VwM0MweEdqbzRGLVlYUmhlZzRrMXBBZXNYMHlBYUhsYjJ0N0hDRVJsblZQMFVpdnpOZ2RhcHU2dGlpNGFPcEk3TC1yMw?oc=5",
+   "summary": "3.7 magnitude earthquake hits Lake County, Tenn. localmemphis.com",
+   "publish_time": "2026-12-26 17:31:00",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "NRT Global Flood Products - NASA Earthdata (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlM4aGtsUXJCX3hBTkpPeTVKUEJfaHpkdC1STU9LQlpNQXoxb2podWxEN2MwMnhnN2ZRM1ZCUkhoSHBUcjdObFlEX2hOWEduZlMzc1B5U1dyQWExSk1pNWtobjM0c3J3azA0M1duVkZ6Vm00aUk4U2luYlI1djYxMEJIaGNfTnotWEllNF9LSWxtREcxX2FGVFdmX0E0WGpE?oc=5",
+   "summary": "NRT Global Flood Products NASA Earthdata (.gov)",
+   "publish_time": "2026-12-23 08:00:00",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Flood watch for Eastern North Carolina for Sunday and Monday caused by persistent rainfall - Charlotte Observer",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wdEVRWjZ1NDF0ZzY5MnpackhyQTZRVXNna0JtOURJbFBwRXhLdUpHQ19mZFI5N2hSNFBXYzA1bmF6aXdybHRJZGZrUm9VcmFIV1ZSTldzemp1LUlkdGxKbkMwdlpIV2lUWS1NX2l0dUxmUWlVQ1FkZGhnUnJDdw?oc=5",
+   "summary": "Flood watch for Eastern North Carolina for Sunday and Monday caused by persistent rainfall Charlotte Observer",
+   "publish_time": "2026-12-26 18:52:06",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "UPDATE: Flood advisory issued for Northern California until early Saturday evening - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kc2VvVHllQlVQWmxUTFRRdlRXVElNRUxNUG9sbHgwUzVidjdIcTJWY3VSZmJhUENBell2ZHV6dnVHUkx2ZkdHeG1HTWs4am1rX2NRN19BcDMxSzUxb0FoVHlobEtkRm1ocUZPTmJWYw?oc=5",
+   "summary": "UPDATE: Flood advisory issued for Northern California until early Saturday evening Sacramento Bee",
+   "publish_time": "2026-12-26 19:46:08",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "UPDATE: Flood warning affecting Sonoma County Saturday afternoon, says the NWS - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCbWx6OUItaWdKeDhVZXl6TzV5NHhKb3hMU2JuR3BRS2Y1emJNZW1pRXRyWVJBd2VsazliaEhiT1NfVDg5alVNcTFmV2JFLThpeWxWaGs5ZlFNUHZjZERIdE9FVXRXdG13aVYycVgyTQ?oc=5",
+   "summary": "UPDATE: Flood warning affecting Sonoma County Saturday afternoon, says the NWS Sacramento Bee",
+   "publish_time": "2026-12-26 20:40:06",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "UPDATE: Flood advisory issued for San Francisco and San Mateo counties Saturday afternoon - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEOWpOa0NVcDlwaE5Fb3hJT0llT1dwa2VEOUdCYU1iR1dSdlFPamVZaW5mWi1TNVdIZ2hPbmI4TkRzQXFZZGlFZjFKYU9waVI0bDlyZlI3MWZJRGpuRHJCVTljVVBsem4xQmRoLWdEbw?oc=5",
+   "summary": "UPDATE: Flood advisory issued for San Francisco and San Mateo counties Saturday afternoon Sacramento Bee",
+   "publish_time": "2026-12-26 19:46:06",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "The NWS issues coastal flood advisory until Sunday afternoon - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yd3VYcE1EMzRnam1QOEFvSUJGM1Z3V1JJbzQzRk12UWN6V2xvaXV4eGhieV9oX1NPbTRwUm5wUVU3NWp3ZVB6STdUbTlJaE0xUVRXdzRFRGlpdlpwUDJKMFZ1Tml0ZlREMXhwbEZQWQ?oc=5",
+   "summary": "The NWS issues coastal flood advisory until Sunday afternoon Sacramento Bee",
+   "publish_time": "2026-12-26 20:20:06",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Breaking: New wildfire reported in Los Angeles County on Dec. 26 - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PNTBCcnhNeWNSd3padXI1bTc3cEFEajJLMGRUSHFKSnB3NzVtVUwxYnJkT2tpQUowb2xXem1KUEh0Qi1qc1puSDQxWVhQWFpMY0ZSeEp3SE1WaXlUSkNqWGU0WGJKR1A3V2hPMmhHaWoxZmNp?oc=5",
+   "summary": "Breaking: New wildfire reported in Los Angeles County on Dec. 26 Sacramento Bee",
+   "publish_time": "2026-12-26 19:06:06",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Coastal flood advisory in place for Malibu Coast and Los Angeles Saturday midday - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4aXhKVXVnQ3hnS2dndzZ3eVRPN1pHNGVGamVWbUkzWUoyNkpfdVZuMUlsTXJWcEx4NS01ZlgwZjBqcG1OU1JvQVcxaW5sZFFwZElJc3duQ3FrUDBFR1lnU3Q0MlR4bkw1OGlMaXBqQQ?oc=5",
+   "summary": "Coastal flood advisory in place for Malibu Coast and Los Angeles Saturday midday Sacramento Bee",
+   "publish_time": "2026-12-26 20:14:06",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "UPDATE: Flood advisory previously issued for Lake County will expire at 11 a.m. - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50RmFaeWhudHRSNElzdDZyQk5wOEF3RE5HLXpGemRrYmtZZXQ3SjVLN1NUaHN2X2ZTQVVQNEVGMWltMXdLUElJVUdjeDhvSkwtNXVFM0dTSDl3d0h4RTRKcDRVbUZfQkV4aU1PSW9iMA?oc=5",
+   "summary": "UPDATE: Flood advisory previously issued for Lake County will expire at 11 a.m. Sacramento Bee",
+   "publish_time": "2026-12-26 19:18:09",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Flood advisories issued for parts of the Bay Area due to excessive rainfall - CBS News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdnFkcjRYSXJUTFp3VFRVTGtRRzRvb3F6dmJBR0YxVHh6RGx4TzNqT2hYakJpWkh2S2dLR3BtRlhva0xtUkhObkdpY21hQy1mODBQTGRlWU1FSER5WERKVm9XeTQ0UW42SW54NGp6REJ4WlhxSUxiMHlGdEswWExka0wtMGdTUmZwTU9nZFVXLUoxREp4dEE?oc=5",
+   "summary": "Flood advisories issued for parts of the Bay Area due to excessive rainfall CBS News",
+   "publish_time": "2026-12-26 18:11:48",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "North Bay under a flood advisory until Saturday midday due to heavy rainfall - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96TTF2VjlXc1J0NjNRdlFXM3BVVjVOTGJEbWxFX2FQaWpyejVhNUFkZXptLXBvbTZEX0ZVT0VoVFJlZm5WUjBPeUZXNmpIaXdwYllCaTJCTWtUc1ZqdkVfWnFoRTAySnhibk16Yy1IMA?oc=5",
+   "summary": "North Bay under a flood advisory until Saturday midday due to heavy rainfall Sacramento Bee",
+   "publish_time": "2026-12-26 15:50:09",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Flood watch issued for central North Carolina on Sunday into Monday morning - CBS17.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWRsVGFzRkJMbHlmMm8zd3BzVV9MdjllLTdJd2VORHl4Z1liS0VJQ3M3a1UtVjJpSXp2SzVXZ2dtdTBwOVlIU3gtTENYUGdmVXRpWV91QTJneVdFd0RVRS1UVTZlWXZ6WlZ3SVBLeENhdm1BalBLVXdQNEx1M2ZCSWVPbGJSX3NNMXg1cURWNlJDV3NEN25KZG9CUUxITW1pc0Y1NVN2RkM5VWUxbXBOaXltTTBWZ1Fad2dPOVdB0gHDAUFVX3lxTE80V1JEUWhuSHZZaFctTlpqa0lYcnY1M3FPM2NHcWRaM2duWnpmeU00eE5lMnBtOWRReWZrTkRUMWJfZGVrR0g1TnhkSnNKOGItejN6RDNTLV8xYWZLcDg0R0ZJTXpMZGJBeGZDOThiTmJaT0o5LVNGYnFCVTZUbHlwWWlBcmp4Zk82ZVo3VU5jcjlrd1ZscjdSRmwzVGtZQi1JQkZvN0NMTWpPMHQ1dkxKMlJNVk5GaF9PT1FqN0hNNUhvcw?oc=5",
+   "summary": "Flood watch issued for central North Carolina on Sunday into Monday morning CBS17.com",
+   "publish_time": "2026-12-26 18:49:23",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "GUEST COLUMN: We must manage the costs and risks of wildfire - Rogue Valley Times",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GV2x1Njh3ZU9qYnpUaU1lWDF5Zjc3dFQ4LVJWYm5yMlhTMVkyVEJWWncwaFBSOU1Wc0dtVmtwMGt5ZlJ6LWxtdjVSTkNuREZSblpmcXZQRkFyNWYzOFJiNHczdm1Cb1hnNkF5bDVsb1FGTHVpQ3FoaW5xSjh6QQ?oc=5",
+   "summary": "GUEST COLUMN: We must manage the costs and risks of wildfire Rogue Valley Times",
+   "publish_time": "2026-12-26 15:01:24",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Seismic activity on Dec. 26: Earthquake near Pinnacles, CA reported - magnitude 2.8 - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HWmlPNXFWVlBNRk1wbDJrbmdhSE9pZmdRdE5BVUFSajBqaC16eDExVXhXMkI1dnloeUdqT2FwMjFPbGF6ejZna19hX0FIMXhOclVDQWw4Skg0T0w0bkJwMTlveHJlZXdkUExPSEt3NG41Q1ljYWlYcVFaS3E?oc=5",
+   "summary": "Seismic activity on Dec. 26: Earthquake near Pinnacles, CA reported - magnitude 2.8 Sacramento Bee",
+   "publish_time": "2026-12-26 15:08:06",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Coastal flood advisory likely to expire at noon - Sacramento Bee",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pZGg1VlJWV2dnMmFzQlM3NWRPNTdrYU42dzdPMElOR0xURVNDUk9Pa2IxcHFyNEViYzlpMkFnT05FcWFvc2pRWGJqUTdOQkUxNHZqaXQxRVAxTnBEWk1DSlVSaEIxeUgxVTNHNXJEbw?oc=5",
+   "summary": "Coastal flood advisory likely to expire at noon Sacramento Bee",
+   "publish_time": "2026-12-26 20:14:07",
+   "source_key": "gnews_disaster",
+   "source_name": "GoogleNews·洪涝灾害",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Man kayaks in his basement after storms flood homes - NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEZxV1Q1Ry1JSG5ORU9FOW5hYmNXUENadlhITXVQMFYtYjItdzdHMEZlLTNZRm5MVUZiMGw3YUlsYU03TERnVTF5eDNuN2x3cDlpQlhaNUdfNzY2ZEZna240R0hTZ25NcnNqcno4M2xFMFMzMHViNjF1ZEM5TkZaX2lfQll0ckJpZDZTaDdrM2g4UmJfOVdaSWdFQzRzMWJVQXNv?oc=5",
+   "summary": "Man kayaks in his basement after storms flood homes NBC News",
+   "publish_time": "2026-12-26 16:31:25",
    "source_key": "gnews_disaster",
    "source_name": "GoogleNews·洪涝灾害",
    "region": "GLOBAL",
@@ -3282,17 +3315,6 @@
    "kind": "aggregator"
   },
   {
-   "title": "Peer-reviewed research examines how doctoral education can balance AI literacy with academic integrity - PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR2l6RmlqWThDaG5ZemV2WS0zTG1LRUVEZ1pQZ0pZYlVsekhPWDNQUWxpQ2tIMDJTeWtJQThzZmQ3RFRWU192b0NJZWFxcEF6UjFOTHJuVE80ajA1bE5vM2RRV0VPYXk1TXdZUHRBOGFYajVuaGxNb0psc2hTWjQ0YU82LXhnUkNPOEJfQ1NaOUhIMTR3cGQ5SEJZMHJwRm9PRVVKUDVsb2dpVDNWYXZlYWZzUW5Wc3Jfb2JTbll3d2lyYk1ycUxPaklfMVBVbV9WTzRpSWRpTDZqSHA4WHBxT0U1dXNHb2Ixanp0eXVQZw?oc=5",
-   "summary": "Peer-reviewed research examines how doctoral education can balance AI literacy with academic integrity PR Newswire",
-   "publish_time": "2026-12-23 18:00:00",
-   "source_key": "gnews_research",
-   "source_name": "GoogleNews·科研论文",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
    "title": "Master of global affairs students turn Guatemala agriculture research into peer-reviewed study - Keough School of Global Affairs",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaE0tUkRUbF9aSC1FNXNDUHNkZ284VkNfWVlCOGpqSUxreW9ReFBxYm9XWWEyN2J4M1lLUGw0MjNVNE5PQktUZVpPWFYzVDFJWmlrNlhmR3BQYXYwR0ZMUWdQY3pxS00yUHdVUVhWOTgxV0E1SHlIakdhUXlYQkhKQ011UnJvYTlfbXJYTXktZHFYR1Rub0ZEN083UjhxbzB4YlZod3Nrdzk3YTBYaVRRUVQ5VXl2ZWZrTGZLRjIzZGJVMzlBN3dSdHFxZ1dOSkdOWUQtWQ?oc=5",
    "summary": "Master of global affairs students turn Guatemala agriculture research into peer-reviewed study Keough School of Global Affairs",
@@ -3308,6 +3330,17 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2gwUDliN1RVUEVpY0VhZVYyRDFSbzBwNGhhcjZvdC1yX0hKX29tMm56Ui1JaDVXU1l6UGpPTXVOa1o4aEhCa0Q5dVlhTnp4bmVyWlRDOWVuOWp5MTRxWHYtdGpEVzQ3aGVjdmlUUVhGWlo3QnhlSTBGNk1LRzVfREtMSWdKc1NDamZudWtNQy1uMzJQLUtKcnRfeDBuQnlCN04zeEdLdWV2SkJjYno0XzJuSTc4dUxqS1lhazV4Z0VROE9YVTY3Rg?oc=5",
    "summary": "Peer-reviewed study demonstrates preserved platelet function in Realheart® TAH News-Medical",
    "publish_time": "2026-10-20 07:00:00",
+   "source_key": "gnews_research",
+   "source_name": "GoogleNews·科研论文",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Peer-reviewed research examines how doctoral education can balance AI literacy with academic integrity - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR2l6RmlqWThDaG5ZemV2WS0zTG1LRUVEZ1pQZ0pZYlVsekhPWDNQUWxpQ2tIMDJTeWtJQThzZmQ3RFRWU192b0NJZWFxcEF6UjFOTHJuVE80ajA1bE5vM2RRV0VPYXk1TXdZUHRBOGFYajVuaGxNb0psc2hTWjQ0YU82LXhnUkNPOEJfQ1NaOUhIMTR3cGQ5SEJZMHJwRm9PRVVKUDVsb2dpVDNWYXZlYWZzUW5Wc3Jfb2JTbll3d2lyYk1ycUxPaklfMVBVbV9WTzRpSWRpTDZqSHA4WHBxT0U1dXNHb2Ixanp0eXVQZw?oc=5",
+   "summary": "Peer-reviewed research examines how doctoral education can balance AI literacy with academic integrity PR Newswire",
+   "publish_time": "2026-12-23 18:00:00",
    "source_key": "gnews_research",
    "source_name": "GoogleNews·科研论文",
    "region": "GLOBAL",
@@ -3370,10 +3403,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Nexalin Announces Fifth Peer-Reviewed Publication in - GlobeNewswire",
-   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPeEp5eTFFRl9UOGVZOGdvVUhzWVdsdUprR0NIMnR1RnhOeFFsbEg1TGRYdjFVNy1wWFZHMG1UQlB4c2IyaUFaMG04TXlySExXTzk5OTZ5Z1lvdTZTMmV1Tl9fQXJUV2xYUmF6SkYwNUJzWWxTeG1RRDJPZUdQRHBzN0ZJT0VNSHJUbG9CaW1oNEYyZGtnRHhOWjIwa0lEalo4c1kwSUxtZE12VGgxY0NHcEdTOTVZNlo2eDhwd2pHOTV4WThZNnBQV1RqbnljWTE2NGkydnVTdkh6S2NxUmx2OVA2RnQyRDdGM01HZW0wU1MwQUVhMUotcjYyYVRIdnlFY3c5aDdJbjZhZDEzV0x3d3JLWUV1QlRSNzNvLS15SjVtLUVyRDJIZkw2OUpxRVJYbWVES3JMMDVMSWNBM1BrdVpjWl9QaDM1Vzl2SzBpbDZkZ1pFUDBfeWhkNTdIclJzZFVNTC1DU3lTWnZh?oc=5",
-   "summary": "Nexalin Announces Fifth Peer-Reviewed Publication in GlobeNewswire",
-   "publish_time": "2026-12-21 13:25:00",
+   "title": "Abstrax Publishes Peer-Reviewed Study, Open Framework to Advance Cannabis Inhalation Science - Cannabis Business Times",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSkF1aDlfemt0dVdQNW83UDk5ZTkySll3VTJyeVhXa3IwWnBsQ0Q3eGdoM3FHSkVVVDJHZDg0a1VvUEVpZlJNSEVzT1ZhOXZSbHBEN2g5ZVpnQVlObllXY0tmRFo2a1BDR1k5ZHZ4aldzU1luaUJBTGpFcC1WLTgzNUpzN3g4VkdIQnlfTGg3QmZIa3JSOG5UQTZ3akd5djF6djdJYXdLR3hvQmY5Nlg0anNCMXBOOUR6WGFlYm5FUXBIWTByWG5iQkd4dVZEd0FWMVlfOElvZ2ZYX3oza3JKNC1sNmp1MlA3ckE?oc=5",
+   "summary": "Abstrax Publishes Peer-Reviewed Study, Open Framework to Advance Cannabis Inhalation Science Cannabis Business Times",
+   "publish_time": "2026-12-03 08:00:00",
    "source_key": "gnews_research",
    "source_name": "GoogleNews·科研论文",
    "region": "GLOBAL",
@@ -3381,10 +3414,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Abstrax Publishes Peer-Reviewed Study, Open Framework to Advance Cannabis Inhalation Science - Cannabis Business Times",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSkF1aDlfemt0dVdQNW83UDk5ZTkySll3VTJyeVhXa3IwWnBsQ0Q3eGdoM3FHSkVVVDJHZDg0a1VvUEVpZlJNSEVzT1ZhOXZSbHBEN2g5ZVpnQVlObllXY0tmRFo2a1BDR1k5ZHZ4aldzU1luaUJBTGpFcC1WLTgzNUpzN3g4VkdIQnlfTGg3QmZIa3JSOG5UQTZ3akd5djF6djdJYXdLR3hvQmY5Nlg0anNCMXBOOUR6WGFlYm5FUXBIWTByWG5iQkd4dVZEd0FWMVlfOElvZ2ZYX3oza3JKNC1sNmp1MlA3ckE?oc=5",
-   "summary": "Abstrax Publishes Peer-Reviewed Study, Open Framework to Advance Cannabis Inhalation Science Cannabis Business Times",
-   "publish_time": "2026-12-03 08:00:00",
+   "title": "Nexalin Announces Fifth Peer-Reviewed Publication in - GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPeEp5eTFFRl9UOGVZOGdvVUhzWVdsdUprR0NIMnR1RnhOeFFsbEg1TGRYdjFVNy1wWFZHMG1UQlB4c2IyaUFaMG04TXlySExXTzk5OTZ5Z1lvdTZTMmV1Tl9fQXJUV2xYUmF6SkYwNUJzWWxTeG1RRDJPZUdQRHBzN0ZJT0VNSHJUbG9CaW1oNEYyZGtnRHhOWjIwa0lEalo4c1kwSUxtZE12VGgxY0NHcEdTOTVZNlo2eDhwd2pHOTV4WThZNnBQV1RqbnljWTE2NGkydnVTdkh6S2NxUmx2OVA2RnQyRDdGM01HZW0wU1MwQUVhMUotcjYyYVRIdnlFY3c5aDdJbjZhZDEzV0x3d3JLWUV1QlRSNzNvLS15SjVtLUVyRDJIZkw2OUpxRVJYbWVES3JMMDVMSWNBM1BrdVpjWl9QaDM1Vzl2SzBpbDZkZ1pFUDBfeWhkNTdIclJzZFVNTC1DU3lTWnZh?oc=5",
+   "summary": "Nexalin Announces Fifth Peer-Reviewed Publication in GlobeNewswire",
+   "publish_time": "2026-12-21 13:25:00",
    "source_key": "gnews_research",
    "source_name": "GoogleNews·科研论文",
    "region": "GLOBAL",
@@ -3535,10 +3568,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "President Calls for Data-Driven Farming to Boost Iran’s Food Security - Tasnim",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWZ6b21Vd2lHaWNDOW9qaXpIRFRBbXFsTTNpdGF4c3RhejV6RGpTdkxHcTQ4a3VMai1hb1E4a2MzNkthSVpsYjMzeXpXc0daeEFmaEZSOU5yR0pfVnlBNENLa25MVjZQaGdCTVB5NHFHcTdoRWJndFVsOEhqNEYwMGxfclJjcnkwU3haaFJZZUpYMHdsQzBDMWRKUk10bC0yS3E5cnJfNWZRUUNXUFZ3TW5BMnJUcjJVU1d4emltSdIBxAFBVV95cUxNdE84eDk4SHJiOHZHMWNKX2ZxVVFYWEVsaWlUS3JidUtpUmFHUWhXOWlvZVcybmRBMm5hTW9MZjFTVkVld2IwSEpkX2NBYjB2am9ieUJlSEhYbC1TNGcxNVhDUHg4Y1dJeHloUDlzSHlWU3N0Rkk1a0VrRDlMbDE0TmFocVVrY0VNek5pbG1WY3liMXk3S3VyUmJqSmR3NDMwRmh0MTRuekozSHRWaEwyQUkyWkQ0QzgxY25mOERKY1RxeDlG?oc=5",
-   "summary": "President Calls for Data-Driven Farming to Boost Iran’s Food Security Tasnim",
-   "publish_time": "2026-12-26 13:11:57",
+   "title": "Cuba: US warship sighting raises concerns over military action and food security - AgroLatam",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGtrSlhVUU1qUVBUcmlrVlpKU0JsN3dLRFF6R3FNQXF6MUUydHpGUjdySU5sczZHZ25xNWZKdkRCa1M5Ukl5c3lWYVRLNy1IZjVCNnFWNUhyVEs2OHgxOGNFblF0TkxLeUhIQWJ5WEtiTHd1QVFOckZjeG15QzVRV290SklBTncwN3NKdjE4MGFmcVFRZjRKamZwdUJpcHRIM0NQV1hsWF96S2xyTG5pT0ZobnZKTlA4RjBtbXpwWDU?oc=5",
+   "summary": "Cuba: US warship sighting raises concerns over military action and food security AgroLatam",
+   "publish_time": "2026-12-26 20:10:20",
    "source_key": "gnews_food",
    "source_name": "GoogleNews·粮食歉收",
    "region": "GLOBAL",
@@ -3557,10 +3590,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey - CSIS | Center for Strategic and International Studies",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0xXWkxVS3RwYmtFbUR4Z0tlajJMRXF2dmpheGRiZW92djRvZzItT1lKb1Q3S09NR1VkeUJ0Z05ZdzlYQjFkWTRLRkxxOU1fVVd3MGZBZ3ltajB4d1g1amlQVWRrTmM1ZjZDSE45STROclRtWWpiNUU2VHAtckE0cGpQVFBRcmF4YnA2Q0U3bmxrZGFkSHVCZGRHVUJuOExhaUV4OGg2eWp4SUdFM3Z3Wlp0dGJPVUdX?oc=5",
-   "summary": "Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey CSIS | Center for Strategic and International Studies",
-   "publish_time": "2026-12-16 08:00:00",
+   "title": "President Calls for Data-Driven Farming to Boost Iran’s Food Security - Tasnim",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWZ6b21Vd2lHaWNDOW9qaXpIRFRBbXFsTTNpdGF4c3RhejV6RGpTdkxHcTQ4a3VMai1hb1E4a2MzNkthSVpsYjMzeXpXc0daeEFmaEZSOU5yR0pfVnlBNENLa25MVjZQaGdCTVB5NHFHcTdoRWJndFVsOEhqNEYwMGxfclJjcnkwU3haaFJZZUpYMHdsQzBDMWRKUk10bC0yS3E5cnJfNWZRUUNXUFZ3TW5BMnJUcjJVU1d4emltSdIBxAFBVV95cUxNdE84eDk4SHJiOHZHMWNKX2ZxVVFYWEVsaWlUS3JidUtpUmFHUWhXOWlvZVcybmRBMm5hTW9MZjFTVkVld2IwSEpkX2NBYjB2am9ieUJlSEhYbC1TNGcxNVhDUHg4Y1dJeHloUDlzSHlWU3N0Rkk1a0VrRDlMbDE0TmFocVVrY0VNek5pbG1WY3liMXk3S3VyUmJqSmR3NDMwRmh0MTRuekozSHRWaEwyQUkyWkQ0QzgxY25mOERKY1RxeDlG?oc=5",
+   "summary": "President Calls for Data-Driven Farming to Boost Iran’s Food Security Tasnim",
+   "publish_time": "2026-12-26 13:11:57",
    "source_key": "gnews_food",
    "source_name": "GoogleNews·粮食歉收",
    "region": "GLOBAL",
@@ -3568,10 +3601,21 @@
    "kind": "aggregator"
   },
   {
-   "title": "Diversified supply key to food security: IFAD president - 巴士的報",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGpBZV9KSDZXZjZkcWxJWnlQMWZ6cXBQOUZoaEFsand6QkVyYWVXRnozSUNuaGVCY0NscUdza19QamI1Yzc3TUYzNnpiQ2FUU0dOUmJIRE5Bam5zMk9hVWdfZ0U0dkVDZ3Y3azhSY3R5T0t2Yy1hV2QxekV6UWtYbWV3aVpTQ0VZcWVtY0hhUHdJY25FWGdTcEdfZUhvNk1UbWFkMWVweGhHQQ?oc=5",
-   "summary": "Diversified supply key to food security: IFAD president 巴士的報",
-   "publish_time": "2026-12-26 07:19:00",
+   "title": "Community Food Security Fund will support nonprofits that help neighbors access food - WV News",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUVFRaG5IX2l1djZ1SGRoV0QwbnpBakpVMEkyTHhEb0lIb3QtMkE5V3FueUJ0UlRKY2J4U3V2SEFEYWgzQTJJZHl6d2RDQl9Sd2w2LXNPa1haU2xHX1pPd2xuSzNPZkhaTXFETFhGRkxpV3gzZGtYN2d4U3djeXdwdExyX3VPS1lueFc3WERPUHZobW1obFp2NktFU2hOSTR1d1JVZEtOWmd6djdWQzJBTGNNZnE3MGFtazIzUGh0VVRIc1lOdmFCYVRiOW1nSkJpOW5uUnNDTjNqMHd1OEwwTDJTWm1pN290Zk9XZnRCclNSNTJIaVllcVRRcEgxNlJ6aE9FdE9EUm1tVzE4?oc=5",
+   "summary": "Community Food Security Fund will support nonprofits that help neighbors access food WV News",
+   "publish_time": "2026-12-24 21:00:00",
+   "source_key": "gnews_food",
+   "source_name": "GoogleNews·粮食歉收",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0xXWkxVS3RwYmtFbUR4Z0tlajJMRXF2dmpheGRiZW92djRvZzItT1lKb1Q3S09NR1VkeUJ0Z05ZdzlYQjFkWTRLRkxxOU1fVVd3MGZBZ3ltajB4d1g1amlQVWRrTmM1ZjZDSE45STROclRtWWpiNUU2VHAtckE0cGpQVFBRcmF4YnA2Q0U3bmxrZGFkSHVCZGRHVUJuOExhaUV4OGg2eWp4SUdFM3Z3Wlp0dGJPVUdX?oc=5",
+   "summary": "Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey CSIS | Center for Strategic and International Studies",
+   "publish_time": "2026-12-16 08:00:00",
    "source_key": "gnews_food",
    "source_name": "GoogleNews·粮食歉收",
    "region": "GLOBAL",
@@ -3601,10 +3645,32 @@
    "kind": "aggregator"
   },
   {
+   "title": "IPC South Sudan food insecurity and malnutrition analysis - World Health Organization (WHO)",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQnhtelhSSzNnRXhyTWd2cnhXQkQxVXQxejg3MGZBU1NybFZIWFdFYnBQRnk2RmVaNkZQLVF0LUQ2N041RHZMUnZZbm0yN2RYek1ZbzhWNmUzMjhHSDROenpCUGhNQ0dQZ2FkZFdOVVczVUxNS2lkYWR5b0xHc3NSdzJ1czczZU8zMjB1VVJlb2VpWjQ4ajN1TjZCQ2R5TVVt?oc=5",
+   "summary": "IPC South Sudan food insecurity and malnutrition analysis World Health Organization (WHO)",
+   "publish_time": "2026-12-23 08:07:35",
+   "source_key": "gnews_food",
+   "source_name": "GoogleNews·粮食歉收",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
    "title": "Fighting Hunger on Campus - UC San Diego Today",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85bjNPRjdpOTBuc3hlT3Z2Sl8tdy1fV1hfblJFZTZYYTlIeFoyWnh3VjZCZG5UbVptMjVxNFRHREtuUjFfbjhYdVpSY2wwTUVFWWRidXpBQWdWU3p4VHdjRjV2eng?oc=5",
    "summary": "Fighting Hunger on Campus UC San Diego Today",
    "publish_time": "2026-12-22 16:04:51",
+   "source_key": "gnews_food",
+   "source_name": "GoogleNews·粮食歉收",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Diversified supply key to food security: IFAD president - 巴士的報",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGpBZV9KSDZXZjZkcWxJWnlQMWZ6cXBQOUZoaEFsand6QkVyYWVXRnozSUNuaGVCY0NscUdza19QamI1Yzc3TUYzNnpiQ2FUU0dOUmJIRE5Bam5zMk9hVWdfZ0U0dkVDZ3Y3azhSY3R5T0t2Yy1hV2QxekV6UWtYbWV3aVpTQ0VZcWVtY0hhUHdJY25FWGdTcEdfZUhvNk1UbWFkMWVweGhHQQ?oc=5",
+   "summary": "Diversified supply key to food security: IFAD president 巴士的報",
+   "publish_time": "2026-12-26 07:19:00",
    "source_key": "gnews_food",
    "source_name": "GoogleNews·粮食歉收",
    "region": "GLOBAL",
@@ -3711,21 +3777,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "The coordination of agricultural carbon reduction and sink and food security in China: Evidence from interpretable machine learning - Nature",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HUlA0bTJOaGhFZF9lQjQyeWVXWXBiVFhtdjUzdl93Tkw2c1NyS0JiVWp6UERNLWJyVkdWa1h1eS1iUEpaYjZTVzdnTS01UUtqWDNPSE5SaVZNaVB1M0xn?oc=5",
-   "summary": "The coordination of agricultural carbon reduction and sink and food security in China: Evidence from interpretable machine learning Nature",
-   "publish_time": "2026-12-08 08:00:00",
-   "source_key": "gnews_food",
-   "source_name": "GoogleNews·粮食歉收",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "WFP-FAO Joint Monthly Monitor of Food Security and Nutrition Risks in Cambodia - UN World Food Programme",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHVacGdISHBoeUZyOGZ6UzRJdmQtNlhrQ0V2LWREVTc0N0RzUnFiUGRTMzRIejlTNHBoZVloQmx0U1J3c2VFcVNIMHRXT1R2OTdLdGVqLVpqTk9GUE5YWWt0T1JQaFB6dFZtdlZ2WUdWVjk3S0pHdlNMQUdsRlUwbmk1V1NMVkNrOVZURXFkWGxWRGFKWXlrODN0Q2xxYTZpczMyYzU2ZWo?oc=5",
-   "summary": "WFP-FAO Joint Monthly Monitor of Food Security and Nutrition Risks in Cambodia UN World Food Programme",
-   "publish_time": "2026-12-14 12:00:00",
+   "title": "Nigeria’s Agricultural Potential Is Not the Same as Food Security - PM News Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzV4QWFqWFpiR1Y0anNZRjlsUHd6NlhFMmtGbEx2TlBhQmdySEVwRDIxT0hvVW9jZzdUelZZMWtpcDQ1dEtzTjR4ejgzWGhmSWFGSDZxVk5xZHVjTnM0ajBOa0c4a1AzajJ3OXNLbHZxeVdwX0VNeWZhc1NJVjRzQ1BpT1NMV3pzTWVXRGduWW9JU0x5SnVrb1hPQ2txMDRqQm92WQ?oc=5",
+   "summary": "Nigeria’s Agricultural Potential Is Not the Same as Food Security PM News Nigeria",
+   "publish_time": "2026-12-26 17:45:57",
    "source_key": "gnews_food",
    "source_name": "GoogleNews·粮食歉收",
    "region": "GLOBAL",
@@ -3744,10 +3799,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Black Sea disruption: implications for food security in Asia and the Pacific - ReliefWeb",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGt4YXB5eWFlUHdmZU83LXdiaGsxX2UzVFFULXNJTEw2UHhVTzhVYjV6ZHJBcWMzT3QyT0ozdmZaQlNBNDN5Q0Jodk5kZEpibmNrZzlOWEdVWTVHRU1oZXl4YjhESV84ZGxzd01YVDhySmFZMFNSWEZKNERvd0l6Ml9TYmQzaUhKNk40MVNFYnFNM2FTZjhMeENVbUVmTEpBWE9IRlllMA?oc=5",
-   "summary": "Black Sea disruption: implications for food security in Asia and the Pacific ReliefWeb",
-   "publish_time": "2026-12-09 08:00:00",
+   "title": "WFP-FAO Joint Monthly Monitor of Food Security and Nutrition Risks in Cambodia - UN World Food Programme",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHVacGdISHBoeUZyOGZ6UzRJdmQtNlhrQ0V2LWREVTc0N0RzUnFiUGRTMzRIejlTNHBoZVloQmx0U1J3c2VFcVNIMHRXT1R2OTdLdGVqLVpqTk9GUE5YWWt0T1JQaFB6dFZtdlZ2WUdWVjk3S0pHdlNMQUdsRlUwbmk1V1NMVkNrOVZURXFkWGxWRGFKWXlrODN0Q2xxYTZpczMyYzU2ZWo?oc=5",
+   "summary": "WFP-FAO Joint Monthly Monitor of Food Security and Nutrition Risks in Cambodia UN World Food Programme",
+   "publish_time": "2026-12-14 12:00:00",
    "source_key": "gnews_food",
    "source_name": "GoogleNews·粮食歉收",
    "region": "GLOBAL",
@@ -3755,10 +3810,21 @@
    "kind": "aggregator"
   },
   {
-   "title": "SAOS warns Scotland must rethink how it protects food supplies - Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9JWjRxb0pqbWduNmxhRFUzaV9pZ0FsLXNOZ3VKc3R4ajlRSHBOOG94MF9McUhNaUpaZWJ3?oc=5",
-   "summary": "SAOS warns Scotland must rethink how it protects food supplies Howl.link",
-   "publish_time": "2026-12-26 08:08:17",
+   "title": "The coordination of agricultural carbon reduction and sink and food security in China: Evidence from interpretable machine learning - Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HUlA0bTJOaGhFZF9lQjQyeWVXWXBiVFhtdjUzdl93Tkw2c1NyS0JiVWp6UERNLWJyVkdWa1h1eS1iUEpaYjZTVzdnTS01UUtqWDNPSE5SaVZNaVB1M0xn?oc=5",
+   "summary": "The coordination of agricultural carbon reduction and sink and food security in China: Evidence from interpretable machine learning Nature",
+   "publish_time": "2026-12-08 08:00:00",
+   "source_key": "gnews_food",
+   "source_name": "GoogleNews·粮食歉收",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Black Sea disruption: implications for food security in Asia and the Pacific - ReliefWeb",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGt4YXB5eWFlUHdmZU83LXdiaGsxX2UzVFFULXNJTEw2UHhVTzhVYjV6ZHJBcWMzT3QyT0ozdmZaQlNBNDN5Q0Jodk5kZEpibmNrZzlOWEdVWTVHRU1oZXl4YjhESV84ZGxzd01YVDhySmFZMFNSWEZKNERvd0l6Ml9TYmQzaUhKNk40MVNFYnFNM2FTZjhMeENVbUVmTEpBWE9IRlllMA?oc=5",
+   "summary": "Black Sea disruption: implications for food security in Asia and the Pacific ReliefWeb",
+   "publish_time": "2026-12-09 08:00:00",
    "source_key": "gnews_food",
    "source_name": "GoogleNews·粮食歉收",
    "region": "GLOBAL",
@@ -3777,39 +3843,6 @@
    "kind": "aggregator"
   },
   {
-   "title": "Food security: World Food Organization warns of price increases - Table.Briefings",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnc3akhZMGlDM2x6a3h6VHQtYkpNU3BCSWE5ZVlPSjY4SURweV8tN0ZWclhWSFQtbzNGRjhYcVFEcU5wcXE2Ny1fRDZyVjlVTldJQVByZlBBQTZxeDEtTFptRmVpdTc0blJzdjF6Q1RUYUlXX2pQeV95UEpuZm50TGhCdmRxLVZYdkNFX3FzOXIwZ3ZRSFRiaUVTQTNNRkZJ?oc=5",
-   "summary": "Food security: World Food Organization warns of price increases Table.Briefings",
-   "publish_time": "2026-12-22 04:01:44",
-   "source_key": "gnews_food",
-   "source_name": "GoogleNews·粮食歉收",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Strait of Hormuz Disruptions: What it means for food security | - UN Trade and Development (UNCTAD)",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUdQRWNCN3U0bFJZZzVWVk5FTnEzZUFITlRXTnpCV0p4VXpHcktmeGZTZTBPdnRoQTA0V0hPSHhUR1UwOGZ2bTIyWGQyWEU1bTdYMWVLTG54QlpLQXRqYUxqbzVRbURKVFdKN3VST2lRRXFVT1lyNkg5cy1QWFBaV24xMU1na2R1aWlQMg?oc=5",
-   "summary": "Strait of Hormuz Disruptions: What it means for food security | UN Trade and Development (UNCTAD)",
-   "publish_time": "2026-12-10 14:15:59",
-   "source_key": "gnews_food",
-   "source_name": "GoogleNews·粮食歉收",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Agriculture: Targeting farms, production facilities assault on foundations of food security - وكالة سبأ",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Xa211bVZURXRYVVBCUlhJOUZhcDUzaEhoZDVtQ2VoTzZuWVp1b0FYUngwZGJVTEpYaWtrdzlndXJ2bUdpOTlvZXM1aXY4aDQ?oc=5",
-   "summary": "Agriculture: Targeting farms, production facilities assault on foundations of food security وكالة سبأ",
-   "publish_time": "2026-12-26 16:57:07",
-   "source_key": "gnews_food",
-   "source_name": "GoogleNews·粮食歉收",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
    "title": "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5",
    "summary": "OPEC Loses Its Grip on Oil Markets After Iran War Crude Oil Prices Today | OilPrice.com",
@@ -3821,10 +3854,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Natural Gas Price Forecast 2027: Storage Surplus Keeps Sellers in Control - FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3M3UUd3Qkh3QlU5aVpxYnQ4Vm9HcUd1eS01aFdYVVFnekNvVDVXVlZ1cVVpZ1c5c1IyVFRuSVFwUWVYQmw3ZElpb0Zaai1iOWVFRWo4SUdvX0tBY1lHOUtyV2JNbF9MRWtXZWIybVB5RnF1QXNxTGVfMWVRUUdvQmNLVE81d3o0YUlCUEJkZExlcF9Oc0JxY1FMaFF6bkJWUmhGQ0NYZkJXX0xRb2hpMTVMUTdsdlVkNS0tQ3BKOFc?oc=5",
-   "summary": "Natural Gas Price Forecast 2027: Storage Surplus Keeps Sellers in Control FXEmpire",
-   "publish_time": "2026-12-26 12:03:50",
+   "title": "Crude Oil Futures - CME Group",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91QktnQjlMV0dtQUE3Ry14c3FrcS13WGVBLTFHdkgzYUN3Q2dnYkdCbGZySTY1WDlpOXRZLXFzOWtsQW4xRkNMekdxTUt6NlB3YXhlVjR5Uk4wUUp1VENmZFFUYXNaZ0NkSlBuMzJuR3pfanBCb2c?oc=5",
+   "summary": "Crude Oil Futures CME Group",
+   "publish_time": "2026-12-24 18:44:59",
    "source_key": "gnews_oil",
    "source_name": "GoogleNews·能源大宗",
    "region": "GLOBAL",
@@ -3843,10 +3876,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Crude Oil Futures - CME Group",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91QktnQjlMV0dtQUE3Ry14c3FrcS13WGVBLTFHdkgzYUN3Q2dnYkdCbGZySTY1WDlpOXRZLXFzOWtsQW4xRkNMekdxTUt6NlB3YXhlVjR5Uk4wUUp1VENmZFFUYXNaZ0NkSlBuMzJuR3pfanBCb2c?oc=5",
-   "summary": "Crude Oil Futures CME Group",
-   "publish_time": "2026-12-25 01:22:52",
+   "title": "Natural Gas Price Forecast 2027: Storage Surplus Keeps Sellers in Control - FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3M3UUd3Qkh3QlU5aVpxYnQ4Vm9HcUd1eS01aFdYVVFnekNvVDVXVlZ1cVVpZ1c5c1IyVFRuSVFwUWVYQmw3ZElpb0Zaai1iOWVFRWo4SUdvX0tBY1lHOUtyV2JNbF9MRWtXZWIybVB5RnF1QXNxTGVfMWVRUUdvQmNLVE81d3o0YUlCUEJkZExlcF9Oc0JxY1FMaFF6bkJWUmhGQ0NYZkJXX0xRb2hpMTVMUTdsdlVkNS0tQ3BKOFc?oc=5",
+   "summary": "Natural Gas Price Forecast 2027: Storage Surplus Keeps Sellers in Control FXEmpire",
+   "publish_time": "2026-12-26 12:03:50",
    "source_key": "gnews_oil",
    "source_name": "GoogleNews·能源大宗",
    "region": "GLOBAL",
@@ -3858,17 +3891,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWZuSkJGZmtSdTlPTGtCYzZtaTc1bS1XSHVvTnhoRkU4R240S3FoenQzZFUtOWRVS3VCZEZybVFvXzlEeHhkUDB5allCeGlRdWNlYlNkR1hrbU9FMXJMbURTUWF5Mzl4b05EekZLYVRzWWo2bjJXOU40UWE0czRZMExHejdyX1lCU0F1YWR0WkhmU2F4TFo1MkxlZy1YZ2dEbFlUcHlxVHZSU3c?oc=5",
    "summary": "FERC taking public comments for Bakken East natural gas pipeline North Dakota Monitor",
    "publish_time": "2026-12-23 11:07:15",
-   "source_key": "gnews_oil",
-   "source_name": "GoogleNews·能源大宗",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Brent crude expected to average $82 per barrel in 2027 - Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0dKM0hxUE4tcU1ja3MxRkdIcG5ab2U1MURZcS1lNEN4Z2FyUEVHTXEyajNsTE1tSTI2RzZOcG4xQThwRTVYWlFZeTZyOXBYSXRIMnFuMGZrWDhCdkUtU0d3RGxCeTJDZlNiM1M2VHozaWNLVkNJbkczYjQ0ZDYya2VxRG56azRkaWVGSU5Ya2dVWFRqMVJGNENMQdIBowFBVV95cUxPTEFfTk1qcktXeFdpaWx1ODNheDVOd3lsR1pONnR5eW5teEJ6Q2tFMHh4X2MyWTh2NUJlQzlDRVJCWUhCOGwxZW1NbEl3R2JKTjBLbUNqd1hVSGVmZnFFWkJROG93TDlaY0wzcHhjSHp5bjd1UFkwelRoRnp0Y1hiNk1OdXg4SDhJMVY3WW1RYUdIbGVkbDB1cnVEMkttbzdGMFhn?oc=5",
-   "summary": "Brent crude expected to average $82 per barrel in 2027 Anadolu Ajansı",
-   "publish_time": "2026-12-26 10:56:48",
    "source_key": "gnews_oil",
    "source_name": "GoogleNews·能源大宗",
    "region": "GLOBAL",
@@ -3898,6 +3920,28 @@
    "kind": "aggregator"
   },
   {
+   "title": "Brent crude expected to average $82 per barrel in 2027 - Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0dKM0hxUE4tcU1ja3MxRkdIcG5ab2U1MURZcS1lNEN4Z2FyUEVHTXEyajNsTE1tSTI2RzZOcG4xQThwRTVYWlFZeTZyOXBYSXRIMnFuMGZrWDhCdkUtU0d3RGxCeTJDZlNiM1M2VHozaWNLVkNJbkczYjQ0ZDYya2VxRG56azRkaWVGSU5Ya2dVWFRqMVJGNENMQdIBowFBVV95cUxPTEFfTk1qcktXeFdpaWx1ODNheDVOd3lsR1pONnR5eW5teEJ6Q2tFMHh4X2MyWTh2NUJlQzlDRVJCWUhCOGwxZW1NbEl3R2JKTjBLbUNqd1hVSGVmZnFFWkJROG93TDlaY0wzcHhjSHp5bjd1UFkwelRoRnp0Y1hiNk1OdXg4SDhJMVY3WW1RYUdIbGVkbDB1cnVEMkttbzdGMFhn?oc=5",
+   "summary": "Brent crude expected to average $82 per barrel in 2027 Anadolu Ajansı",
+   "publish_time": "2026-12-26 10:56:48",
+   "source_key": "gnews_oil",
+   "source_name": "GoogleNews·能源大宗",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "US Natural Gas Slid on Christmas Eve as Warm Forecasts Beat Record LNG Demand - Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFNKZVNCZXNZUXhJQXVPNXphUllTRlhEaTBoLXJSR2ZrZk4wOEZqdkxSbjFrWFY4TFdrMFdQVmVjdW0tMlNSdmhPZEFqWjdUUHNWMFE1dGpXbFJLMkJqVzNMU3JHWUFxUGtUNTlKYTNPdF9SNVlRQlFwdnUwa1paTmtpdDFOMDVWcm5KejJHaXJteUhvckx0VGROWFZZbzFUZ3NyY0xtRmw?oc=5",
+   "summary": "US Natural Gas Slid on Christmas Eve as Warm Forecasts Beat Record LNG Demand Startup Fortune",
+   "publish_time": "2026-12-26 08:57:53",
+   "source_key": "gnews_oil",
+   "source_name": "GoogleNews·能源大宗",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
    "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
    "summary": "Oil price falls to lowest since August on US-Iran war peace hopes BBC",
@@ -3920,32 +3964,21 @@
    "kind": "aggregator"
   },
   {
-   "title": "Letters: Taxes; More natural gas; Enforce gun laws - Bend Bulletin",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkhsbmpUN2gtMFBvRm9vSjBvcVllNnMzYkpVenNXa2sxWXJELUZoS1hWZHZwcUxVbUUwdFQyS3hiUWNaeTRDTWc4MDcwRFVaSHd2WHFlWmF0eWxNck9uMWd0OXNDaWc2UDhHaG5GaWV6S3ZmdGtQTFlIc1JDZHhSLVZYenNwaDZtQWlNYQ?oc=5",
-   "summary": "Letters: Taxes; More natural gas; Enforce gun laws Bend Bulletin",
-   "publish_time": "2026-12-25 18:02:26",
-   "source_key": "gnews_oil",
-   "source_name": "GoogleNews·能源大宗",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "US Natural Gas Slid on Christmas Eve as Warm Forecasts Beat Record LNG Demand - Startup Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFNKZVNCZXNZUXhJQXVPNXphUllTRlhEaTBoLXJSR2ZrZk4wOEZqdkxSbjFrWFY4TFdrMFdQVmVjdW0tMlNSdmhPZEFqWjdUUHNWMFE1dGpXbFJLMkJqVzNMU3JHWUFxUGtUNTlKYTNPdF9SNVlRQlFwdnUwa1paTmtpdDFOMDVWcm5KejJHaXJteUhvckx0VGROWFZZbzFUZ3NyY0xtRmw?oc=5",
-   "summary": "US Natural Gas Slid on Christmas Eve as Warm Forecasts Beat Record LNG Demand Startup Fortune",
-   "publish_time": "2026-12-26 08:57:53",
-   "source_key": "gnews_oil",
-   "source_name": "GoogleNews·能源大宗",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
    "title": "Will Grassroots Backlash Slow the Natural Gas-Fueled AI Boom? - Natural Gas Intelligence",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDZZa1VWaDlQZEw4RWJtb0J2TUlEQ3ZhZlItd1lDcWRnNFpCLXZVRlpGNkVZOHgxWUlOMF9Wa05kNWNzOGppUXhFeDMxU013Vnk0Z2tDVnA5TXNhWThxVGJyT0NjS2ZKcjF6bUZGWnBLWk1wUDlOczkxejA4cXJ6WERTTW9xaS1UZld3SWwtTmtKRFBjYWZLU1BB?oc=5",
    "summary": "Will Grassroots Backlash Slow the Natural Gas-Fueled AI Boom? Natural Gas Intelligence",
    "publish_time": "2026-12-24 17:10:00",
+   "source_key": "gnews_oil",
+   "source_name": "GoogleNews·能源大宗",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Letters: Taxes; More natural gas; Enforce gun laws - Bend Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkhsbmpUN2gtMFBvRm9vSjBvcVllNnMzYkpVenNXa2sxWXJELUZoS1hWZHZwcUxVbUUwdFQyS3hiUWNaeTRDTWc4MDcwRFVaSHd2WHFlWmF0eWxNck9uMWd0OXNDaWc2UDhHaG5GaWV6S3ZmdGtQTFlIc1JDZHhSLVZYenNwaDZtQWlNYQ?oc=5",
+   "summary": "Letters: Taxes; More natural gas; Enforce gun laws Bend Bulletin",
+   "publish_time": "2026-12-25 18:02:26",
    "source_key": "gnews_oil",
    "source_name": "GoogleNews·能源大宗",
    "region": "GLOBAL",
@@ -3986,10 +4019,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "World's Largest Wind Farm Begins Operations in North Sea - Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnRKSHlXTmdsM1A2NzNQRU5yYkQwN2d1RGE4cVNSRWxhSWh1cDBfMjdqUUV2YXZvclR5c2I0Rnp6VEhNQnkwZHVfSXBzaWtqaWtNZFZFM0xONHlHdVhjenlqdWhEbnhDempiWDNLaTdXOHBhcDJ3NVV4VkZFWWI1QUNOek8zVEZWUnBBOGo3UDhBWjZNbjJUU0xoc2ItSXFId29fVkF1TC1nVXRJY25Ob9IBtgFBVV95cUxOR3lHeEpCa2thWHVTS1k2MXl3ZW8zSUtLQ1ZqLTRBbHNScHU3VWFYb3ZGNnpvQUxTbFFKenFUZ2NtaWNTaW0tb2QwSnQ2UWRnam9jcnc2RGQ2anp6VDZmMXFuRXh3YnJkaVZMRkF3NFBkM0swdkkzcnljYTNJQjNhamtDVXpINjM1X19RZ1J6cUtHQVJDOGV2OFJueFh3TlNQZnc4cGxSbF9Sa3ZZUW1vLTltd0lwZw?oc=5",
-   "summary": "World's Largest Wind Farm Begins Operations in North Sea Crude Oil Prices Today | OilPrice.com",
-   "publish_time": "2026-12-25 22:00:00",
+   "title": "Natural Gas Futures Bounce Back as Weather Models Turn Colder - Natural Gas Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2FCWTZiRmxkNU5LaEVrV01qd0c2c0JHS0ptS3NfS2MwWDF3ZGZrMHo3RHltUWxwdGxPcFpZd2UyUlNVVDlWckYtQnBNWklyZE5PQmdTSGpOSTd0U2NLdnEwRF9HZFVQV1RFV2Q0Q2tJUFVpUnJOQ1FtdU4yNVVYci1ndW9BVFM3ZVNvVi15UXdSZkhSYTdXVndEWQ?oc=5",
+   "summary": "Natural Gas Futures Bounce Back as Weather Models Turn Colder Natural Gas Intelligence",
+   "publish_time": "2026-12-22 13:43:46",
    "source_key": "gnews_oil",
    "source_name": "GoogleNews·能源大宗",
    "region": "GLOBAL",
@@ -4030,10 +4063,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Forest co-op studying renewable natural gas project - SNNewsWatch.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTBvSXMyd2ExSjFWcUpvMkE1M2JNUEJxWDV5Q2lOTVNOQ3lCa1RKeWl5UjFaWUQxdGp2eGZvc1ROS0FCaHIwd0M0U3R6MzdfWXNWRlYzdDUtYlA4ZW94Wmo5djRjZFhiZF96YU1zUFFxTXFIbVE2cE1HSmJENkRxZVNoQkpQN05GMC0xUmlfQkFkS3hQZDZ0WXNnZWxDLVgy?oc=5",
-   "summary": "Forest co-op studying renewable natural gas project SNNewsWatch.com",
-   "publish_time": "2026-12-26 15:00:00",
+   "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks - Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTkta2lxX3o1aThZSDhSZzBuQklHQTZEMEtDNWU0bjZVeVUwcGNJWk45XzBYVXhKSWV6UHdaMXBRYWp2X0xldzJHMzdMTDIyRHVNYlIzUFd2SXBYbUNzNmgwZE9FeDllQUZTalBISmV5ZjF2RVpKLVJVMnFxdEVxQVZBRWpEVWRiYXQ5ak5PNGRGNER5ZU40aGdHZVFWU1hTTjZfTWhxeUZacUVVb3dWaEdmeDJrU0k4U0HSAb8BQVVfeXFMUHI4RmhoTlp0cEdHZDkzUkpodVhBQ2NCYTNtWlRxS1E4SmRvZDlPVEZ0blU1b3RIM0VFbGVjdzBqUFROMjRPYmlfdHJ2WXRuWXlQRzBId3NiSEdvOXRKYXdtcUtvdll4cU0teDI5YXc0MVVBTkkxZmo5VnlhblJVNEN6a2ItU2tvSWhpeGpPRDN1eTFyUU1BTU03RWtPZnRWMHZmNWJqLXgwUjRrckh5Q3AwLUxNUWVUdHJlVUVaSGc?oc=5",
+   "summary": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks Crude Oil Prices Today | OilPrice.com",
+   "publish_time": "2026-12-08 08:00:00",
    "source_key": "gnews_oil",
    "source_name": "GoogleNews·能源大宗",
    "region": "GLOBAL",
@@ -4052,21 +4085,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Natural Gas Futures Bounce Back as Weather Models Turn Colder - Natural Gas Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2FCWTZiRmxkNU5LaEVrV01qd0c2c0JHS0ptS3NfS2MwWDF3ZGZrMHo3RHltUWxwdGxPcFpZd2UyUlNVVDlWckYtQnBNWklyZE5PQmdTSGpOSTd0U2NLdnEwRF9HZFVQV1RFV2Q0Q2tJUFVpUnJOQ1FtdU4yNVVYci1ndW9BVFM3ZVNvVi15UXdSZkhSYTdXVndEWQ?oc=5",
-   "summary": "Natural Gas Futures Bounce Back as Weather Models Turn Colder Natural Gas Intelligence",
-   "publish_time": "2026-12-22 13:43:46",
-   "source_key": "gnews_oil",
-   "source_name": "GoogleNews·能源大宗",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks - Crude Oil Prices Today | OilPrice.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTkta2lxX3o1aThZSDhSZzBuQklHQTZEMEtDNWU0bjZVeVUwcGNJWk45XzBYVXhKSWV6UHdaMXBRYWp2X0xldzJHMzdMTDIyRHVNYlIzUFd2SXBYbUNzNmgwZE9FeDllQUZTalBISmV5ZjF2RVpKLVJVMnFxdEVxQVZBRWpEVWRiYXQ5ak5PNGRGNER5ZU40aGdHZVFWU1hTTjZfTWhxeUZacUVVb3dWaEdmeDJrU0k4U0HSAb8BQVVfeXFMUHI4RmhoTlp0cEdHZDkzUkpodVhBQ2NCYTNtWlRxS1E4SmRvZDlPVEZ0blU1b3RIM0VFbGVjdzBqUFROMjRPYmlfdHJ2WXRuWXlQRzBId3NiSEdvOXRKYXdtcUtvdll4cU0teDI5YXc0MVVBTkkxZmo5VnlhblJVNEN6a2ItU2tvSWhpeGpPRDN1eTFyUU1BTU03RWtPZnRWMHZmNWJqLXgwUjRrckh5Q3AwLUxNUWVUdHJlVUVaSGc?oc=5",
-   "summary": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks Crude Oil Prices Today | OilPrice.com",
-   "publish_time": "2026-12-08 08:00:00",
+   "title": "Natural Gas and Oil Prices Ease, but US Inflation Proves Stubbornly High - Natural Gas Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWlDVzRXQ0RqTUlPdlcyaFMzOGJ1S3NXUFBwd3l6WVQtbFVPVG5VMENzZmxxWFRKY3hyNnVtM040MW1IOFphbktPaDdSaEt6ZUdFMFQyVnlPRkJiRkd3TVlqRHZETlRkRVVjMDZ6TkVWNXEzeDlYSmQ2QlZQUXhKT0JuTHRucnk1MjJIYkg4cXdSTFpqLUNOWW5VeURNeXBad1VsYVNkUkM?oc=5",
+   "summary": "Natural Gas and Oil Prices Ease, but US Inflation Proves Stubbornly High Natural Gas Intelligence",
+   "publish_time": "2026-12-23 16:54:00",
    "source_key": "gnews_oil",
    "source_name": "GoogleNews·能源大宗",
    "region": "GLOBAL",
@@ -4078,6 +4100,17 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXJIY1QtRVNzeFNVaHEzTE92cVljaWpkUFIxSldZWUlfVklvRXZvcTZvMFF1WHAxTnNQNW1rTHk1VTFNSFZqTW1FLUNsZjhITWNSY0VRb3VaRXczbTRrQmd1S1RncXFZZTNBWTU4YjFhTE1BWEZFanZId3dBa0lQTjR4X0IwUmo4eWdOQkF5U0VZdU1NV2pKd3NnWTYxSGdtSVE00gGoAUFVX3lxTE44eGhBRTE1QXItRXF4UWJYWGV0VTBJNkpVaDVrOEVRTkY3SnY4bGotUVhxc25Pc2V0WVZKNW9RRVNjdFl3Q3FFX3ZhN25XMEJRM3c1TFVlcnhLMFR4S1NEZDUtRHlmcjFIdWFfRGlybE15V0pSemlSbHBDVzlRVEo2bkZpN25hMFN5Z0p2dnFLUWJ3bi1zMFZxM1UxNjcybW5NQlVmSTkyUA?oc=5",
    "summary": "These Zombie Energy Projects Are Rising From the Dead Crude Oil Prices Today | OilPrice.com",
    "publish_time": "2026-12-24 18:00:00",
+   "source_key": "gnews_oil",
+   "source_name": "GoogleNews·能源大宗",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz - Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2RFMTJ6ejRNcWFFT2FUR1lLSlNyT2E1NnZFUi1tSHh0aUJQb0gyTmJ2ZHpYamtxUlR0eFJ3U0pSTEd0Y194eUxHUGRSdE84dndOcWptaEtyeXNkc0I5QzRjTWFYZlhKa0NXV0VVRTRoTDNVOFlYOVVyc1k1RFRtdWR1RC03QlJrV2Z1UUlpaUtHdEg5TWhEVmd3Q3ZpZlJUdHc1VnVFTzZiVklJRm5Xb9IBtgFBVV95cUxOTXRxX2NnZ3NDaXhXVW1aVk1FMWlNdmVlUmlmNjBMa3ktRW9weTBBaXlWblJGT0lwT0dHZlRRUWhQSXByTGplRDhGZnJXaDZTNTRaR2c5MG5xWGEtMkJ1VXA4aVdCbVVQUVlmM2dSNmttVFF3bURjb3NBZjN2a292TmY2VEFySDNpSFRTMTNZa3lvSHVfTDg0aldNS0tfTm9PZHNYYVJ4cUhVcXBRZkNHSHhsY09XUQ?oc=5",
+   "summary": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz Crude Oil Prices Today | OilPrice.com",
+   "publish_time": "2026-12-23 12:00:00",
    "source_key": "gnews_oil",
    "source_name": "GoogleNews·能源大宗",
    "region": "GLOBAL",
@@ -4107,32 +4140,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkJnZnZUMU9jRHdXODBUbWhoY2liNE12U3Via29VczNWNFNTVjFVeXRwM1AyU3dFUWs1Y2FmVm5YVF9nekhXY0hnMnhOQk4xdHpoYnpGWkUteDdlcDVRLUM3SE1Oa1RpSXZGZEt6N1hjSC1GZU1CVjRsS2V6NFdJdm1fY1RUdU45ZWJoQWxRT2ZzSmNIazdBNDg2QzduY3JIZXIxVmNIcl9nUzZDUk1OUllMLVpIaEVMcXpXMmVUM2tISjhVbHB2dEhLOEZxX29jYTNUWnRNNzNnSENx?oc=5",
-   "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight The Washington Post",
-   "publish_time": "2026-12-26 16:53:12",
-   "source_key": "gnews_fed",
-   "source_name": "GoogleNews·美联储",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
    "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated Reuters",
    "publish_time": "2026-12-23 23:39:48",
-   "source_key": "gnews_fed",
-   "source_name": "GoogleNews·美联储",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Key Inflation Measure Hits Three-Year High - WSJ",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZmJzYkxwa19MUWhQMTJYbWtYZEs2Zk5LTFUzZmZ3VFQta3F0TGxsbFpZMWN3ZFFJZ1lTRFkxaklIUVhzU0RyUjllQWp5RWk5alhqQTdmSUJXdWFOUlRGQ05ZdXRUcnFCempWSDl4T3JvUjBUSjZtcEN3OXRNNllYYWNtQWt5NGNDeGJQOHJTcEdrTVIxWFE?oc=5",
-   "summary": "Key Inflation Measure Hits Three-Year High WSJ",
-   "publish_time": "2026-12-23 15:58:00",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4151,10 +4162,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Federal Reserve Seeks En Banc Rehearing of Eighth Circuit Decision Invalidating Debit Card Interchange Fee Cap - Consumer Finance Monitor",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc2ZKeC1TeTdlOWRQa2RjbkVwYXo0b0VDU3JJZTE1VDhnYTBDMFRZcVNBZjZEZkRQa2JsSUQxSmNjLWFYa0F5MENmYWRlXzlFUm43NVkxVG1YWHhyWUhSY085WjMzS3BacTVkMjZqQlY0bUhibVZsM0ZiM1p4TFVOS0phU1lrN1BNOVo2UHU0OWlDYXhJSmFUY3lmdi1uY3dqRFp5ZFo4N2h6VnhCMkZlekFsN0dlZkdYOURnRm00am53NGM5SncybmREVlRzNTNYR3BNc2JSNXdxT0JfcVdON3d1U2N4VFMtMk1lX2R0QmplcG8?oc=5",
-   "summary": "Federal Reserve Seeks En Banc Rehearing of Eighth Circuit Decision Invalidating Debit Card Interchange Fee Cap Consumer Finance Monitor",
-   "publish_time": "2026-12-24 16:01:35",
+   "title": "Key Inflation Measure Hits Three-Year High - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZmJzYkxwa19MUWhQMTJYbWtYZEs2Zk5LTFUzZmZ3VFQta3F0TGxsbFpZMWN3ZFFJZ1lTRFkxaklIUVhzU0RyUjllQWp5RWk5alhqQTdmSUJXdWFOUlRGQ05ZdXRUcnFCempWSDl4T3JvUjBUSjZtcEN3OXRNNllYYWNtQWt5NGNDeGJQOHJTcEdrTVIxWFE?oc=5",
+   "summary": "Key Inflation Measure Hits Three-Year High WSJ",
+   "publish_time": "2026-12-23 15:58:00",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4184,10 +4195,21 @@
    "kind": "aggregator"
   },
   {
-   "title": "Personal incomes rose in November - Marketplace.org",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRW51UWE2SldQREZzYnd3YkRzYlhsUTVCbF9iQ0pCYXU0b1BINmFuLWs0QVNVcnh2MjhrTFdyTjVvUjdObnRVVHV6bFNHRl9MV0VBUS1qWTdlME13YzZjSlBSWlhsY3JlWHRzTEctOW9ybG1mYWxodXdWZkhOR1VCdnRvcnViSmtsYnpRSFE0dk9RQTk1S1BsVWZB?oc=5",
-   "summary": "Personal incomes rose in November Marketplace.org",
-   "publish_time": "2026-12-25 22:42:35",
+   "title": "Nearly half of Americans planned to give fewer gifts this year due to inflation, study finds - KTVF Fairbanks",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU2s1OUJLaW1QNElzc1p6eDVmSjVDd3plTWdHSUFleEVtWmlZZS1xYllEWEkwLW1LTlAxVHJYbE82aTBrYlJ3eldZM2VaeGxSeTNoWWVWdDdsdkZlSjdKWkZjbVJFRXZPZll0cXBCeVhPZUNNbmd5NWdrdkxRNFV6dUVIM2lZdk05LWlaOVQxb2dSNXh6V2h0VkNFVXAxcXhFSERJVXRDTmU2eDhZREo5c3lnUng3MXM3QVpLQXoxUjVGd1RGcmp2M9IB3AFBVV95cUxPZnhwWjlVNzRLdG42SXFCODRaazlldFptRnBuWWlDU0RfN28tMXZvYmJYOVZoVzVBanU3QzV2OHRuT3RvQlUyckREbEM5QVdzVDdsOUhSNHR2UDVZLWRiV0hPX2tqbkJxc0hMY1lKbFdHVkFpYmpieHZ6VnUyeHpoWENzUGtfRmRydmFmdXJ5TTY4dmE0WVlfMVh6ZzZkSEVkVTFPZ1g2c21OUzVicUtLZmNtM0g5SGxubmRYOEQ4Y2ZrQWtXWjk4OE56Q0xnUzdGcTl1Zko0aUl4eXJL?oc=5",
+   "summary": "Nearly half of Americans planned to give fewer gifts this year due to inflation, study finds KTVF Fairbanks",
+   "publish_time": "2026-12-26 20:44:00",
+   "source_key": "gnews_fed",
+   "source_name": "GoogleNews·美联储",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3BOWjVRdkdWa2RReHFIQklVcnNINzlKY1c4S3Y0ZzFZeF85S2NmRUZSazZtcG9rY3FiMldVT2kweWt4UV93aGdYS3gybEN1T3VyajlZUTNhM3pNMzVWVjdvdjBSSE1ueGUtWENVNXZtQ056cE1UelFKcng5c2tyek5jb0pXR2F3NjFRNXVkbjREVzEtN01XbTNEdnVCMGtLVGo1ckpQYnphRUlpYkd6NTRZc2ZtcTdxQlVRQ1hhdmhKZ1BlaGhfclJoZWpWbXM?oc=5",
+   "summary": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target PBS",
+   "publish_time": "2026-12-23 15:38:28",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4217,10 +4239,21 @@
    "kind": "aggregator"
   },
   {
-   "title": "Food Inflation Stocks Investors Are Watching Before Crop Costs Rise - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVpTNjJRb1N2ZkRJb25fS0ZLd3ZlblJRSDVsX25YS2F2TnJrT2lOOEtGYW5YcFhBOVA2d09KdGxGQ1N0V3FXRlF6X0ZEaGRYRl95QjZRcmt5RGZMcWFMTXpxTmJmTGtial95UXRoRVJIei1VWHBwY1Ntb1RGbEV3ZVd6UWhkMzNlbnJVRzFrR1VNZm9qVmF4MVZ3YmY3VUFIWF9TNEhRWjI?oc=5",
-   "summary": "Food Inflation Stocks Investors Are Watching Before Crop Costs Rise Yahoo Finance",
-   "publish_time": "2026-12-26 10:07:04",
+   "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
+   "summary": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds Yahoo Finance",
+   "publish_time": "2026-12-23 14:55:10",
+   "source_key": "gnews_fed",
+   "source_name": "GoogleNews·美联储",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkJnZnZUMU9jRHdXODBUbWhoY2liNE12U3Via29VczNWNFNTVjFVeXRwM1AyU3dFUWs1Y2FmVm5YVF9nekhXY0hnMnhOQk4xdHpoYnpGWkUteDdlcDVRLUM3SE1Oa1RpSXZGZEt6N1hjSC1GZU1CVjRsS2V6NFdJdm1fY1RUdU45ZWJoQWxRT2ZzSmNIazdBNDg2QzduY3JIZXIxVmNIcl9nUzZDUk1OUllMLVpIaEVMcXpXMmVUM2tISjhVbHB2dEhLOEZxX29jYTNUWnRNNzNnSENx?oc=5",
+   "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight The Washington Post",
+   "publish_time": "2026-12-26 16:53:12",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4239,10 +4272,21 @@
    "kind": "aggregator"
   },
   {
-   "title": "Peak Inflation Doesn't Mean We've Seen The Low Of This Correction (SPY) - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaW1LYTdfRkFvU2RxeXlzNE5wMVFrSWtPYkVySlo1UG5fV3dwbFEyRFQxUklhWWhpa2NTRzdSYXVybndWUlRTRjdnQU5jU1NZUWprbXlaZDBPeFpGdm4wbUVDR0c4U2w5RGJnN0tiazY2Qjd2MVAwYUR2N3FIT0luQ1VtMC1ySi0zZC0xWnpjT1JXdWozVmJhWjNScld0RzBYQVQzVWIxNA?oc=5",
-   "summary": "Peak Inflation Doesn't Mean We've Seen The Low Of This Correction (SPY) Seeking Alpha",
-   "publish_time": "2026-12-26 12:30:00",
+   "title": "Personal incomes rose in November - Marketplace.org",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRW51UWE2SldQREZzYnd3YkRzYlhsUTVCbF9iQ0pCYXU0b1BINmFuLWs0QVNVcnh2MjhrTFdyTjVvUjdObnRVVHV6bFNHRl9MV0VBUS1qWTdlME13YzZjSlBSWlhsY3JlWHRzTEctOW9ybG1mYWxodXdWZkhOR1VCdnRvcnViSmtsYnpRSFE0dk9RQTk1S1BsVWZB?oc=5",
+   "summary": "Personal incomes rose in November Marketplace.org",
+   "publish_time": "2026-12-25 22:42:35",
+   "source_key": "gnews_fed",
+   "source_name": "GoogleNews·美联储",
+   "region": "GLOBAL",
+   "lang": "en",
+   "kind": "aggregator"
+  },
+  {
+   "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
+   "summary": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% Bloomberg.com",
+   "publish_time": "2026-12-23 15:54:53",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4272,10 +4316,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - AP News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
-   "summary": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target AP News",
-   "publish_time": "2026-12-23 14:52:00",
+   "title": "Food Inflation Stocks Investors Are Watching Before Crop Costs Rise - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVpTNjJRb1N2ZkRJb25fS0ZLd3ZlblJRSDVsX25YS2F2TnJrT2lOOEtGYW5YcFhBOVA2d09KdGxGQ1N0V3FXRlF6X0ZEaGRYRl95QjZRcmt5RGZMcWFMTXpxTmJmTGtial95UXRoRVJIei1VWHBwY1Ntb1RGbEV3ZVd6UWhkMzNlbnJVRzFrR1VNZm9qVmF4MVZ3YmY3VUFIWF9TNEhRWjI?oc=5",
+   "summary": "Food Inflation Stocks Investors Are Watching Before Crop Costs Rise Yahoo Finance",
+   "publish_time": "2026-12-26 10:07:04",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4283,10 +4327,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "summary": "Gold near one-month low as US rate-hike bets persist despite soft inflation data Reuters",
-   "publish_time": "2026-12-23 02:24:20",
+   "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+   "summary": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution Reuters",
+   "publish_time": "2026-12-23 10:51:00",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4294,10 +4338,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5",
-   "summary": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show Reuters",
-   "publish_time": "2026-12-23 20:49:50",
+   "title": "Dental Prices Rose 5.9% in a Year, Outpacing Inflation, Dental Lab Direct Analysis Finds - Tallahassee Democrat",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYzFoODFMMERkM1hRS3I1Rl9sWVdyWGQwaTB6b2ZRZ20wNmZUUXcxdmx5U1M4UEVBUm1vX0pZam1oNmhkaTNxME1LVmRvWUlESTJwUWEwVUUwSEQ5QVZjOTZiSWx3anktY2lPc3JTd2hCNmJVcXByNXBuLXJZSkwzalRVLXprZTV2bVFLbnVPRHN2NzI0MEdLNzFmVkp2bzhHd1c3RWhiTnV4bURRX21kV0tMMENVWUc0UXc5cmtsWG52Smt3TWUtV0R3Qlh2cWViT0pFSEpMdXo?oc=5",
+   "summary": "Dental Prices Rose 5.9% in a Year, Outpacing Inflation, Dental Lab Direct Analysis Finds Tallahassee Democrat",
+   "publish_time": "2026-12-26 20:49:02",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4305,10 +4349,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "Fed's favored inflation gauge remained elevated in November - Fox Business",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNF93bUNleVRYYTJIeE1uS21nXzJXUUxBNXVjUldlNWtwa2VMSUd3TzJsUU4yb2VLbHB5Smw4ZHM2a3FlNUJ1a2VsT0dKMmV1MW5fX0FmMTd2dHBuQm9CUk1BalI4Ymt2M2N1dVFSZVQzVzBvV2NZQ2dB0gF_QVVfeXFMT2dHUlB1VmxGZm5rcUlCdzVvNjI4Q1NqS25WNVJXdk9UQzZSYURIQXhvY2hIaFNLVkdNVHFVajhrdHFDVFNsWkV1ZFRBNHR1VjRPZWF2VHcwSnNIMGVxRHFrcWFmM0VCR1FDTWJUc0V1YzcyN3VxMGpJazVkS1R4Zw?oc=5",
-   "summary": "Fed's favored inflation gauge remained elevated in November Fox Business",
-   "publish_time": "2026-12-23 15:31:00",
+   "title": "Peak Inflation Doesn't Mean We've Seen The Low Of This Correction (SPY) - Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaW1LYTdfRkFvU2RxeXlzNE5wMVFrSWtPYkVySlo1UG5fV3dwbFEyRFQxUklhWWhpa2NTRzdSYXVybndWUlRTRjdnQU5jU1NZUWprbXlaZDBPeFpGdm4wbUVDR0c4U2w5RGJnN0tiazY2Qjd2MVAwYUR2N3FIT0luQ1VtMC1ySi0zZC0xWnpjT1JXdWozVmJhWjNScld0RzBYQVQzVWIxNA?oc=5",
+   "summary": "Peak Inflation Doesn't Mean We've Seen The Low Of This Correction (SPY) Seeking Alpha",
+   "publish_time": "2026-12-26 12:30:00",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4316,10 +4360,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
-   "summary": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds Yahoo Finance",
-   "publish_time": "2026-12-23 14:55:10",
+   "title": "Fed’s inflation gauge rises to three-year high, odds of rate hike grow - CFO Dive",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRklEVXFsVTY3YTlNMUltYjhNcEQyXzdsVXpiUnRrQWw0MWVrTkdiZFd0SERpWmkzbGt3cTlrZGN2MmoyelZHOHE4bjVfNjVOOXNaU0hWWFNLQTJyVkowX3RDN3EtN3NJQlV2OWFSUHJUdXNRbWVjRE5uM25uNU1SaEtzTG5CQVNQRmR4UW9pdzVrNnhOUUJfeWZSOFVfaWtVZXFaMTY5UzZidWN2dzFacDhqd0tYNzBHUVE?oc=5",
+   "summary": "Fed’s inflation gauge rises to three-year high, odds of rate hike grow CFO Dive",
+   "publish_time": "2026-12-23 18:21:08",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
@@ -4338,21 +4382,10 @@
    "kind": "aggregator"
   },
   {
-   "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - AFP.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVpkTUxGY0NIWEd0eFBfRjJFb0p3anNLazV3cmgxbWlOZklZNkVrdGljbC1xM01ocFZ0cm51WU8yMGt2NHFGa1hvWjA4M2pzNjlQbC1mTVEwXzVpUHJubEJBQ1JBZUVJT3RLdXRteWY4Tnp2SjVrOFJMTU9Iem1KMlNhRDJSSlRzcmxUZTRGdGR3RFpVOWpF?oc=5",
-   "summary": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation AFP.com",
-   "publish_time": "2026-12-23 22:07:30",
-   "source_key": "gnews_fed",
-   "source_name": "GoogleNews·美联储",
-   "region": "GLOBAL",
-   "lang": "en",
-   "kind": "aggregator"
-  },
-  {
-   "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-   "summary": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution Reuters",
-   "publish_time": "2026-12-23 10:51:00",
+   "title": "How does medical inflation compare to inflation in the rest of the economy? - Peterson-KFF Health System Tracker",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTkwaS11ZjByekZQTnkxVlhBWjRSdUh3ZDlEcXl4SjJGcDlyMV9ZNUcyZFFuVzFEVldGTHRZN3NfbVd4dENOVWp4Q05OSi1mZDQ4dE5nZk9OODdmVU13eDduM3dCQklxVmVRLTFIa2RQWmtSMXRtdWpEWE85bEUwTDB6amJKZVRxcVkzbEpyMFF1c1M3V3NvYmZaT3dFSjhueHZpZlZ1eUFienVwOE5SUjhaVTRHblVzUlF6OA?oc=5",
+   "summary": "How does medical inflation compare to inflation in the rest of the economy? Peterson-KFF Health System Tracker",
+   "publish_time": "2026-12-04 22:24:50",
    "source_key": "gnews_fed",
    "source_name": "GoogleNews·美联储",
    "region": "GLOBAL",
